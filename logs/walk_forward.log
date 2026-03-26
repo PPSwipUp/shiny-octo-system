@@ -1,0 +1,86 @@
+2026-03-26 22:18:30,045  INFO      Stage 3 Walk-Forward Split Generation — Start
+2026-03-26 22:18:34,848  INFO      Loaded 359566 total windows from 189 files
+2026-03-26 22:18:34,848  INFO        Forward return columns detected — will propagate to splits
+2026-03-26 22:18:34,854  INFO      Data range: 2015-06-28 → 2026-03-26
+2026-03-26 22:18:34,854  INFO      Folds generated: 3
+2026-03-26 22:18:34,854  WARNING   Only 3 folds generated — blueprint requires minimum 4. Consider extending data history or reducing TRAIN_YEARS.
+2026-03-26 22:18:34,854  INFO      ============================================================
+2026-03-26 22:18:34,854  INFO      Fold 1:
+2026-03-26 22:18:34,855  INFO        Train : 2015-06-28 → 2021-06-28
+2026-03-26 22:18:34,855  INFO        Val   : 2021-06-28 → 2022-06-28
+2026-03-26 22:18:34,855  INFO        Test  : 2022-06-28 → 2023-06-28
+2026-03-26 22:18:34,996  INFO        Samples — Train: 94112  Val: 15466  Test: 17508
+2026-03-26 22:18:34,996  INFO        Regime distribution [Fold 1 TRAIN]:
+2026-03-26 22:18:34,997  INFO          Class 0:  6523  (  6.9%)
+2026-03-26 22:18:34,997  INFO          Class 1: 18114  ( 19.2%)
+2026-03-26 22:18:34,997  INFO          Class 2:  7505  (  8.0%)
+2026-03-26 22:18:34,998  INFO          Class 3: 10988  ( 11.7%)
+2026-03-26 22:18:34,998  INFO          Class 4: 32568  ( 34.6%)
+2026-03-26 22:18:34,998  INFO          Class 5: 18414  ( 19.6%)
+2026-03-26 22:18:34,998  INFO        Regime distribution [Fold 1 VAL]:
+2026-03-26 22:18:34,999  INFO          Class 0:   888  (  5.7%)
+2026-03-26 22:18:34,999  INFO          Class 1:  2522  ( 16.3%)
+2026-03-26 22:18:34,999  INFO          Class 2:  1561  ( 10.1%)
+2026-03-26 22:18:34,999  INFO          Class 3:  1466  (  9.5%)
+2026-03-26 22:18:35,000  INFO          Class 4:  4502  ( 29.1%)
+2026-03-26 22:18:35,000  INFO          Class 5:  4527  ( 29.3%)
+2026-03-26 22:18:35,046  INFO        Saved: data/splits/fold_1_train.parquet
+2026-03-26 22:18:35,046  INFO        Saved: data/splits/fold_1_val.parquet
+2026-03-26 22:18:35,046  INFO        Saved: data/splits/fold_1_test.parquet
+2026-03-26 22:18:35,046  INFO      ============================================================
+2026-03-26 22:18:35,047  INFO      Fold 2:
+2026-03-26 22:18:35,047  INFO        Train : 2016-06-28 → 2022-06-28
+2026-03-26 22:18:35,047  INFO        Val   : 2022-06-28 → 2023-06-28
+2026-03-26 22:18:35,047  INFO        Test  : 2023-06-28 → 2024-06-28
+2026-03-26 22:18:35,164  INFO        Samples — Train: 99961  Val: 15428  Test: 26093
+2026-03-26 22:18:35,164  INFO        Regime distribution [Fold 2 TRAIN]:
+2026-03-26 22:18:35,164  INFO          Class 0:  7094  (  7.1%)
+2026-03-26 22:18:35,165  INFO          Class 1: 18101  ( 18.1%)
+2026-03-26 22:18:35,165  INFO          Class 2:  8120  (  8.1%)
+2026-03-26 22:18:35,165  INFO          Class 3: 11797  ( 11.8%)
+2026-03-26 22:18:35,166  INFO          Class 4: 33574  ( 33.6%)
+2026-03-26 22:18:35,166  INFO          Class 5: 21275  ( 21.3%)
+2026-03-26 22:18:35,166  INFO        Regime distribution [Fold 2 VAL]:
+2026-03-26 22:18:35,166  INFO          Class 0:   555  (  3.6%)  ⚠  BELOW 5%
+2026-03-26 22:18:35,167  INFO          Class 1:  2950  ( 19.1%)
+2026-03-26 22:18:35,167  INFO          Class 2:  1938  ( 12.6%)
+2026-03-26 22:18:35,167  INFO          Class 3:  1038  (  6.7%)
+2026-03-26 22:18:35,167  INFO          Class 4:  5112  ( 33.1%)
+2026-03-26 22:18:35,167  INFO          Class 5:  3835  ( 24.9%)
+2026-03-26 22:18:35,218  INFO        Saved: data/splits/fold_2_train.parquet
+2026-03-26 22:18:35,218  INFO        Saved: data/splits/fold_2_val.parquet
+2026-03-26 22:18:35,218  INFO        Saved: data/splits/fold_2_test.parquet
+2026-03-26 22:18:35,218  INFO      ============================================================
+2026-03-26 22:18:35,219  INFO      Fold 3:
+2026-03-26 22:18:35,219  INFO        Train : 2017-06-28 → 2023-06-28
+2026-03-26 22:18:35,219  INFO        Val   : 2023-06-28 → 2024-06-28
+2026-03-26 22:18:35,219  INFO        Test  : 2024-06-28 → 2025-06-28
+2026-03-26 22:18:35,370  WARNING     ⚠  1 instruments had fewer than 20 val rows — fully removed by purge gap.
+2026-03-26 22:18:35,387  INFO        Samples — Train: 102645  Val: 23212  Test: 124001
+2026-03-26 22:18:35,387  INFO        Regime distribution [Fold 3 TRAIN]:
+2026-03-26 22:18:35,387  INFO          Class 0:  6497  (  6.3%)
+2026-03-26 22:18:35,388  INFO          Class 1: 18023  ( 17.6%)
+2026-03-26 22:18:35,388  INFO          Class 2: 10062  (  9.8%)
+2026-03-26 22:18:35,388  INFO          Class 3: 10677  ( 10.4%)
+2026-03-26 22:18:35,389  INFO          Class 4: 32740  ( 31.9%)
+2026-03-26 22:18:35,389  INFO          Class 5: 24646  ( 24.0%)
+2026-03-26 22:18:35,389  INFO        Regime distribution [Fold 3 VAL]:
+2026-03-26 22:18:35,389  INFO          Class 0:  2317  ( 10.0%)
+2026-03-26 22:18:35,390  INFO          Class 1:  3306  ( 14.2%)
+2026-03-26 22:18:35,390  INFO          Class 2:  1112  (  4.8%)  ⚠  BELOW 5%
+2026-03-26 22:18:35,390  INFO          Class 3:  6928  ( 29.8%)
+2026-03-26 22:18:35,390  INFO          Class 4:  7015  ( 30.2%)
+2026-03-26 22:18:35,390  INFO          Class 5:  2534  ( 10.9%)
+2026-03-26 22:18:35,473  INFO        Saved: data/splits/fold_3_train.parquet
+2026-03-26 22:18:35,474  INFO        Saved: data/splits/fold_3_val.parquet
+2026-03-26 22:18:35,474  INFO        Saved: data/splits/fold_3_test.parquet
+2026-03-26 22:18:35,474  INFO      ============================================================
+2026-03-26 22:18:35,474  INFO      Walk-Forward Split Summary:
+2026-03-26 22:18:35,482  INFO      
+ fold train_start  train_end  val_start    val_end test_start   test_end  n_train  n_val  n_test
+    1  2015-06-28 2021-06-28 2021-06-28 2022-06-28 2022-06-28 2023-06-28    94112  15466   17508
+    2  2016-06-28 2022-06-28 2022-06-28 2023-06-28 2023-06-28 2024-06-28    99961  15428   26093
+    3  2017-06-28 2023-06-28 2023-06-28 2024-06-28 2024-06-28 2025-06-28   102645  23212  124001
+2026-03-26 22:18:35,486  INFO      
+Summary saved to data/splits/fold_summary.csv
+2026-03-26 22:18:35,486  INFO      Stage 3 complete — 3 folds ready for training.

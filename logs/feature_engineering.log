@@ -1,0 +1,981 @@
+2026-03-26 22:16:39,284  INFO      Stage 2 Feature Engineering — Start
+2026-03-26 22:16:39,284  INFO      Raw data dir  : /workspaces/shiny-octo-system/data/raw
+2026-03-26 22:16:39,284  INFO      Output dir    : /workspaces/shiny-octo-system/data/processed
+2026-03-26 22:16:39,285  INFO      Found 236 CSV files
+2026-03-26 22:16:39,296  INFO      [IDX]  Loaded index ref for 1D: SP500_GSPC_1D_20150101_20260326.csv
+2026-03-26 22:16:39,299  INFO      [IDX]  Loaded index ref for 1W: SP500_GSPC_1W_20150101_20260326.csv
+2026-03-26 22:16:39,316  INFO      [IDX]  Loaded index ref for 1H: SP500_GSPC_1H_20240405_20260326.csv
+2026-03-26 22:16:39,325  INFO      [IDX]  Loaded index ref for 4H: SP500_GSPC_4H_20240405_20260326.csv
+2026-03-26 22:16:39,325  INFO      [PROC] ASX_ANZAX_1D_20150101_20260326.csv
+2026-03-26 22:16:39,420  INFO        ✓  2665 windows × 29 features
+2026-03-26 22:16:39,421  WARNING     ⚠  Regime class 0 is only 0.7% of samples
+2026-03-26 22:16:39,421  WARNING     ⚠  Regime class 2 is only 3.8% of samples
+2026-03-26 22:16:39,421  WARNING     ⚠  Regime class 3 is only 0.6% of samples
+2026-03-26 22:16:39,421  INFO      [PROC] ASX_ANZAX_1H_20240405_20260326.csv
+2026-03-26 22:16:39,501  WARNING     ✗  No valid windows produced for ASX_ANZAX_1H_20240405_20260326.csv
+2026-03-26 22:16:39,501  INFO      [PROC] ASX_ANZAX_1W_20150101_20260326.csv
+2026-03-26 22:16:39,559  WARNING     ✗  No valid windows produced for ASX_ANZAX_1W_20150101_20260326.csv
+2026-03-26 22:16:39,559  INFO      [PROC] ASX_ANZAX_4H_20240405_20260326.csv
+2026-03-26 22:16:39,640  INFO        ✓  342 windows × 29 features
+2026-03-26 22:16:39,641  INFO      [PROC] ASX_BHPAX_1D_20150101_20260326.csv
+2026-03-26 22:16:39,749  INFO        ✓  2665 windows × 29 features
+2026-03-26 22:16:39,750  INFO      [PROC] ASX_BHPAX_1H_20240405_20260326.csv
+2026-03-26 22:16:39,848  WARNING     ✗  No valid windows produced for ASX_BHPAX_1H_20240405_20260326.csv
+2026-03-26 22:16:39,849  INFO      [PROC] ASX_BHPAX_1W_20150101_20260326.csv
+2026-03-26 22:16:39,902  WARNING     ✗  No valid windows produced for ASX_BHPAX_1W_20150101_20260326.csv
+2026-03-26 22:16:39,902  INFO      [PROC] ASX_BHPAX_4H_20240405_20260326.csv
+2026-03-26 22:16:39,961  INFO        ✓  342 windows × 29 features
+2026-03-26 22:16:39,962  WARNING     ⚠  Regime class 5 is only 0.3% of samples
+2026-03-26 22:16:39,962  INFO      [PROC] ASX_CBAAX_1D_20150101_20260326.csv
+2026-03-26 22:16:40,050  INFO        ✓  2665 windows × 29 features
+2026-03-26 22:16:40,050  WARNING     ⚠  Regime class 0 is only 1.6% of samples
+2026-03-26 22:16:40,050  WARNING     ⚠  Regime class 2 is only 1.7% of samples
+2026-03-26 22:16:40,050  WARNING     ⚠  Regime class 3 is only 1.4% of samples
+2026-03-26 22:16:40,050  WARNING     ⚠  Regime class 5 is only 3.6% of samples
+2026-03-26 22:16:40,051  INFO      [PROC] ASX_CBAAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,155  WARNING     ✗  No valid windows produced for ASX_CBAAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,156  INFO      [PROC] ASX_CBAAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,209  WARNING     ✗  No valid windows produced for ASX_CBAAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,210  INFO      [PROC] ASX_CBAAX_4H_20240405_20260326.csv
+2026-03-26 22:16:40,268  INFO        ✓  342 windows × 29 features
+2026-03-26 22:16:40,269  INFO      [PROC] ASX_CSLAX_1D_20150101_20260326.csv
+2026-03-26 22:16:40,352  INFO        ✓  2665 windows × 29 features
+2026-03-26 22:16:40,353  WARNING     ⚠  Regime class 2 is only 2.4% of samples
+2026-03-26 22:16:40,353  INFO      [PROC] ASX_CSLAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,426  WARNING     ✗  No valid windows produced for ASX_CSLAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,427  INFO      [PROC] ASX_CSLAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,481  WARNING     ✗  No valid windows produced for ASX_CSLAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,481  INFO      [PROC] ASX_CSLAX_4H_20240405_20260326.csv
+2026-03-26 22:16:40,563  INFO        ✓  342 windows × 29 features
+2026-03-26 22:16:40,564  WARNING     ⚠  Regime class 5 is only 3.8% of samples
+2026-03-26 22:16:40,564  INFO      [PROC] ASX_WBCAX_1D_20150101_20260326.csv
+2026-03-26 22:16:40,650  INFO        ✓  2665 windows × 29 features
+2026-03-26 22:16:40,650  WARNING     ⚠  Regime class 0 is only 0.7% of samples
+2026-03-26 22:16:40,650  WARNING     ⚠  Regime class 2 is only 4.7% of samples
+2026-03-26 22:16:40,650  WARNING     ⚠  Regime class 3 is only 0.9% of samples
+2026-03-26 22:16:40,650  WARNING     ⚠  Regime class 5 is only 4.2% of samples
+2026-03-26 22:16:40,651  INFO      [PROC] ASX_WBCAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,723  WARNING     ✗  No valid windows produced for ASX_WBCAX_1H_20240405_20260326.csv
+2026-03-26 22:16:40,723  INFO      [PROC] ASX_WBCAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,773  WARNING     ✗  No valid windows produced for ASX_WBCAX_1W_20150101_20260326.csv
+2026-03-26 22:16:40,774  INFO      [PROC] ASX_WBCAX_4H_20240405_20260326.csv
+2026-03-26 22:16:40,834  INFO        ✓  342 windows × 29 features
+2026-03-26 22:16:40,834  INFO      [PROC] CBOT_ZWF_1D_20150101_20260326.csv
+2026-03-26 22:16:40,927  INFO        ✓  2644 windows × 29 features
+2026-03-26 22:16:40,927  INFO      [PROC] CBOT_ZWF_1H_20240405_20260326.csv
+2026-03-26 22:16:41,052  INFO        ✓  2327 windows × 29 features
+2026-03-26 22:16:41,052  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:41,052  INFO      [PROC] CBOT_ZWF_1W_20150101_20260326.csv
+2026-03-26 22:16:41,105  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:41,105  INFO      [PROC] CBOT_ZWF_4H_20240405_20260326.csv
+2026-03-26 22:16:41,190  INFO        ✓  2248 windows × 29 features
+2026-03-26 22:16:41,191  INFO      [PROC] COMEX_GCF_1D_20150101_20260326.csv
+2026-03-26 22:16:41,278  INFO        ✓  2644 windows × 29 features
+2026-03-26 22:16:41,278  WARNING     ⚠  Regime class 2 is only 0.5% of samples
+2026-03-26 22:16:41,278  WARNING     ⚠  Regime class 5 is only 1.9% of samples
+2026-03-26 22:16:41,279  INFO      [PROC] COMEX_GCF_1H_20240405_20260326.csv
+2026-03-26 22:16:41,451  INFO        ✓  2911 windows × 29 features
+2026-03-26 22:16:41,451  WARNING     ⚠  Regime class 1 is only 1.8% of samples
+2026-03-26 22:16:41,451  WARNING     ⚠  Regime class 4 is only 4.3% of samples
+2026-03-26 22:16:41,452  INFO      [PROC] COMEX_GCF_1W_20150101_20260326.csv
+2026-03-26 22:16:41,515  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:41,516  INFO      [PROC] COMEX_GCF_4H_20240405_20260326.csv
+2026-03-26 22:16:41,654  INFO        ✓  2886 windows × 29 features
+2026-03-26 22:16:41,654  WARNING     ⚠  Regime class 2 is only 0.1% of samples
+2026-03-26 22:16:41,655  WARNING     ⚠  Regime class 5 is only 1.5% of samples
+2026-03-26 22:16:41,655  INFO      [PROC] COMEX_HGF_1D_20150101_20260326.csv
+2026-03-26 22:16:41,773  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:41,773  WARNING     ⚠  Regime class 0 is only 1.4% of samples
+2026-03-26 22:16:41,773  WARNING     ⚠  Regime class 2 is only 1.5% of samples
+2026-03-26 22:16:41,773  WARNING     ⚠  Regime class 3 is only 2.0% of samples
+2026-03-26 22:16:41,774  INFO      [PROC] COMEX_HGF_1H_20240405_20260326.csv
+2026-03-26 22:16:41,928  INFO        ✓  2909 windows × 29 features
+2026-03-26 22:16:41,929  WARNING     ⚠  Regime class 1 is only 2.7% of samples
+2026-03-26 22:16:41,929  WARNING     ⚠  Regime class 2 is only 0.1% of samples
+2026-03-26 22:16:41,929  WARNING     ⚠  Regime class 5 is only 0.0% of samples
+2026-03-26 22:16:41,929  INFO      [PROC] COMEX_HGF_1W_20150101_20260326.csv
+2026-03-26 22:16:41,983  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:41,983  WARNING     ⚠  Regime class 4 is only 0.2% of samples
+2026-03-26 22:16:41,983  INFO      [PROC] COMEX_HGF_4H_20240405_20260326.csv
+2026-03-26 22:16:42,084  INFO        ✓  2886 windows × 29 features
+2026-03-26 22:16:42,085  WARNING     ⚠  Regime class 5 is only 2.2% of samples
+2026-03-26 22:16:42,086  INFO      [PROC] COMEX_SIF_1D_20150101_20260326.csv
+2026-03-26 22:16:42,177  INFO        ✓  2644 windows × 29 features
+2026-03-26 22:16:42,177  WARNING     ⚠  Regime class 0 is only 3.5% of samples
+2026-03-26 22:16:42,177  WARNING     ⚠  Regime class 2 is only 3.8% of samples
+2026-03-26 22:16:42,177  WARNING     ⚠  Regime class 3 is only 4.8% of samples
+2026-03-26 22:16:42,177  INFO      [PROC] COMEX_SIF_1H_20240405_20260326.csv
+2026-03-26 22:16:42,327  INFO        ✓  2910 windows × 29 features
+2026-03-26 22:16:42,327  WARNING     ⚠  Regime class 1 is only 1.3% of samples
+2026-03-26 22:16:42,327  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:42,328  INFO      [PROC] COMEX_SIF_1W_20150101_20260326.csv
+2026-03-26 22:16:42,385  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:42,386  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:42,386  WARNING     ⚠  Regime class 4 is only 0.7% of samples
+2026-03-26 22:16:42,386  INFO      [PROC] COMEX_SIF_4H_20240405_20260326.csv
+2026-03-26 22:16:42,488  INFO        ✓  2886 windows × 29 features
+2026-03-26 22:16:42,489  WARNING     ⚠  Regime class 2 is only 1.8% of samples
+2026-03-26 22:16:42,490  INFO      [PROC] CRYPTO_BTC-USD_1D_20150101_20260326.csv
+2026-03-26 22:16:42,608  INFO        ✓  3924 windows × 29 features
+2026-03-26 22:16:42,608  WARNING     ⚠  Regime class 0 is only 0.6% of samples
+2026-03-26 22:16:42,608  WARNING     ⚠  Regime class 3 is only 0.6% of samples
+2026-03-26 22:16:42,609  INFO      [PROC] CRYPTO_BTC-USD_1H_20240405_20260326.csv
+2026-03-26 22:16:42,776  WARNING     ✗  No valid windows produced for CRYPTO_BTC-USD_1H_20240405_20260326.csv
+2026-03-26 22:16:42,777  INFO      [PROC] CRYPTO_BTC-USD_1W_20150101_20260326.csv
+2026-03-26 22:16:42,830  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:42,830  INFO      [PROC] CRYPTO_BTC-USD_4H_20240405_20260326.csv
+2026-03-26 22:16:42,979  INFO        ✓  3603 windows × 29 features
+2026-03-26 22:16:42,979  WARNING     ⚠  Regime class 2 is only 0.2% of samples
+2026-03-26 22:16:42,980  WARNING     ⚠  Regime class 5 is only 3.7% of samples
+2026-03-26 22:16:42,981  INFO      [PROC] CRYPTO_ETH-USD_1D_20150101_20260326.csv
+2026-03-26 22:16:43,094  INFO        ✓  2881 windows × 29 features
+2026-03-26 22:16:43,095  WARNING     ⚠  Regime class 1 is only 1.2% of samples
+2026-03-26 22:16:43,095  WARNING     ⚠  Regime class 4 is only 2.2% of samples
+2026-03-26 22:16:43,095  INFO      [PROC] CRYPTO_ETH-USD_1H_20240405_20260326.csv
+2026-03-26 22:16:43,270  WARNING     ✗  No valid windows produced for CRYPTO_ETH-USD_1H_20240405_20260326.csv
+2026-03-26 22:16:43,271  INFO      [PROC] CRYPTO_ETH-USD_1W_20150101_20260326.csv
+2026-03-26 22:16:43,320  WARNING     ✗  No valid windows produced for CRYPTO_ETH-USD_1W_20150101_20260326.csv
+2026-03-26 22:16:43,320  INFO      [PROC] CRYPTO_ETH-USD_4H_20240405_20260326.csv
+2026-03-26 22:16:43,464  INFO        ✓  3603 windows × 29 features
+2026-03-26 22:16:43,464  WARNING     ⚠  Regime class 0 is only 1.8% of samples
+2026-03-26 22:16:43,464  WARNING     ⚠  Regime class 2 is only 2.9% of samples
+2026-03-26 22:16:43,464  WARNING     ⚠  Regime class 3 is only 2.2% of samples
+2026-03-26 22:16:43,465  INFO      [PROC] DAX_GDAXI_1D_20150101_20260326.csv
+2026-03-26 22:16:43,550  INFO        ✓  2671 windows × 29 features
+2026-03-26 22:16:43,550  WARNING     ⚠  Regime class 2 is only 0.7% of samples
+2026-03-26 22:16:43,550  WARNING     ⚠  Regime class 5 is only 4.9% of samples
+2026-03-26 22:16:43,551  INFO      [PROC] DAX_GDAXI_1H_20240405_20260326.csv
+2026-03-26 22:16:43,628  WARNING     ✗  No valid windows produced for DAX_GDAXI_1H_20240405_20260326.csv
+2026-03-26 22:16:43,628  INFO      [PROC] DAX_GDAXI_1W_20150101_20260326.csv
+2026-03-26 22:16:43,675  WARNING     ✗  No valid windows produced for DAX_GDAXI_1W_20150101_20260326.csv
+2026-03-26 22:16:43,675  INFO      [PROC] DAX_GDAXI_4H_20240405_20260326.csv
+2026-03-26 22:16:43,779  INFO        ✓  1326 windows × 29 features
+2026-03-26 22:16:43,779  WARNING     ⚠  Regime class 1 is only 2.7% of samples
+2026-03-26 22:16:43,779  WARNING     ⚠  Regime class 2 is only 0.1% of samples
+2026-03-26 22:16:43,780  WARNING     ⚠  Regime class 5 is only 1.0% of samples
+2026-03-26 22:16:43,780  INFO      [PROC] EURONEXT_ASMLAS_1D_20150101_20260326.csv
+2026-03-26 22:16:43,880  INFO        ✓  2696 windows × 29 features
+2026-03-26 22:16:43,881  INFO      [PROC] EURONEXT_ASMLAS_1H_20240405_20260326.csv
+2026-03-26 22:16:43,958  WARNING     ✗  No valid windows produced for EURONEXT_ASMLAS_1H_20240405_20260326.csv
+2026-03-26 22:16:43,958  INFO      [PROC] EURONEXT_ASMLAS_1W_20150101_20260326.csv
+2026-03-26 22:16:44,005  WARNING     ✗  No valid windows produced for EURONEXT_ASMLAS_1W_20150101_20260326.csv
+2026-03-26 22:16:44,006  INFO      [PROC] EURONEXT_ASMLAS_4H_20240405_20260326.csv
+2026-03-26 22:16:44,072  INFO        ✓  1330 windows × 29 features
+2026-03-26 22:16:44,072  WARNING     ⚠  Regime class 0 is only 0.5% of samples
+2026-03-26 22:16:44,072  WARNING     ⚠  Regime class 2 is only 3.2% of samples
+2026-03-26 22:16:44,072  WARNING     ⚠  Regime class 3 is only 0.8% of samples
+2026-03-26 22:16:44,073  INFO      [PROC] EURONEXT_MCPA_1D_20150101_20260326.csv
+2026-03-26 22:16:44,169  INFO        ✓  2697 windows × 29 features
+2026-03-26 22:16:44,169  WARNING     ⚠  Regime class 3 is only 0.3% of samples
+2026-03-26 22:16:44,170  INFO      [PROC] EURONEXT_MCPA_1H_20240405_20260326.csv
+2026-03-26 22:16:44,245  WARNING     ✗  No valid windows produced for EURONEXT_MCPA_1H_20240405_20260326.csv
+2026-03-26 22:16:44,246  INFO      [PROC] EURONEXT_MCPA_1W_20150101_20260326.csv
+2026-03-26 22:16:44,293  WARNING     ✗  No valid windows produced for EURONEXT_MCPA_1W_20150101_20260326.csv
+2026-03-26 22:16:44,293  INFO      [PROC] EURONEXT_MCPA_4H_20240405_20260326.csv
+2026-03-26 22:16:44,363  INFO        ✓  1330 windows × 29 features
+2026-03-26 22:16:44,363  WARNING     ⚠  Regime class 0 is only 3.4% of samples
+2026-03-26 22:16:44,363  WARNING     ⚠  Regime class 2 is only 0.4% of samples
+2026-03-26 22:16:44,364  WARNING     ⚠  Regime class 3 is only 4.3% of samples
+2026-03-26 22:16:44,364  WARNING     ⚠  Regime class 5 is only 2.0% of samples
+2026-03-26 22:16:44,364  INFO      [PROC] EURONEXT_SAPDE_1D_20150101_20260326.csv
+2026-03-26 22:16:44,462  INFO        ✓  2676 windows × 29 features
+2026-03-26 22:16:44,462  WARNING     ⚠  Regime class 0 is only 0.2% of samples
+2026-03-26 22:16:44,463  WARNING     ⚠  Regime class 3 is only 0.8% of samples
+2026-03-26 22:16:44,463  INFO      [PROC] EURONEXT_SAPDE_1H_20240405_20260326.csv
+2026-03-26 22:16:44,572  WARNING     ✗  No valid windows produced for EURONEXT_SAPDE_1H_20240405_20260326.csv
+2026-03-26 22:16:44,572  INFO      [PROC] EURONEXT_SAPDE_1W_20150101_20260326.csv
+2026-03-26 22:16:44,624  WARNING     ✗  No valid windows produced for EURONEXT_SAPDE_1W_20150101_20260326.csv
+2026-03-26 22:16:44,625  INFO      [PROC] EURONEXT_SAPDE_4H_20240405_20260326.csv
+2026-03-26 22:16:44,696  INFO        ✓  1320 windows × 29 features
+2026-03-26 22:16:44,696  WARNING     ⚠  Regime class 2 is only 0.4% of samples
+2026-03-26 22:16:44,697  WARNING     ⚠  Regime class 5 is only 3.3% of samples
+2026-03-26 22:16:44,697  INFO      [PROC] EURONEXT_SIEDE_1D_20150101_20260326.csv
+2026-03-26 22:16:44,798  INFO        ✓  2676 windows × 29 features
+2026-03-26 22:16:44,798  WARNING     ⚠  Regime class 3 is only 0.2% of samples
+2026-03-26 22:16:44,799  INFO      [PROC] EURONEXT_SIEDE_1H_20240405_20260326.csv
+2026-03-26 22:16:44,878  WARNING     ✗  No valid windows produced for EURONEXT_SIEDE_1H_20240405_20260326.csv
+2026-03-26 22:16:44,878  INFO      [PROC] EURONEXT_SIEDE_1W_20150101_20260326.csv
+2026-03-26 22:16:44,930  WARNING     ✗  No valid windows produced for EURONEXT_SIEDE_1W_20150101_20260326.csv
+2026-03-26 22:16:44,931  INFO      [PROC] EURONEXT_SIEDE_4H_20240405_20260326.csv
+2026-03-26 22:16:45,001  INFO        ✓  1320 windows × 29 features
+2026-03-26 22:16:45,001  WARNING     ⚠  Regime class 2 is only 0.7% of samples
+2026-03-26 22:16:45,002  WARNING     ⚠  Regime class 5 is only 2.3% of samples
+2026-03-26 22:16:45,002  INFO      [PROC] EURONEXT_TTEPA_1D_20150101_20260326.csv
+2026-03-26 22:16:45,093  INFO        ✓  2697 windows × 29 features
+2026-03-26 22:16:45,093  WARNING     ⚠  Regime class 0 is only 0.3% of samples
+2026-03-26 22:16:45,093  WARNING     ⚠  Regime class 3 is only 0.1% of samples
+2026-03-26 22:16:45,094  INFO      [PROC] EURONEXT_TTEPA_1H_20240405_20260326.csv
+2026-03-26 22:16:45,178  WARNING     ✗  No valid windows produced for EURONEXT_TTEPA_1H_20240405_20260326.csv
+2026-03-26 22:16:45,178  INFO      [PROC] EURONEXT_TTEPA_1W_20150101_20260326.csv
+2026-03-26 22:16:45,259  WARNING     ✗  No valid windows produced for EURONEXT_TTEPA_1W_20150101_20260326.csv
+2026-03-26 22:16:45,259  INFO      [PROC] EURONEXT_TTEPA_4H_20240405_20260326.csv
+2026-03-26 22:16:45,331  INFO        ✓  1330 windows × 29 features
+2026-03-26 22:16:45,331  WARNING     ⚠  Regime class 5 is only 1.3% of samples
+2026-03-26 22:16:45,332  INFO      [PROC] FOREXCOM_AUDNZDX_1D_20150101_20260326.csv
+2026-03-26 22:16:45,433  INFO        ✓  2747 windows × 29 features
+2026-03-26 22:16:45,433  WARNING     ⚠  Regime class 1 is only 0.4% of samples
+2026-03-26 22:16:45,433  WARNING     ⚠  Regime class 4 is only 4.3% of samples
+2026-03-26 22:16:45,434  INFO      [PROC] FOREXCOM_AUDNZDX_1H_20240405_20260326.csv
+2026-03-26 22:16:45,571  WARNING     ✗  No valid windows produced for FOREXCOM_AUDNZDX_1H_20240405_20260326.csv
+2026-03-26 22:16:45,572  INFO      [PROC] FOREXCOM_AUDNZDX_1W_20150101_20260326.csv
+2026-03-26 22:16:45,627  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:45,627  WARNING     ⚠  Regime class 0 is only 2.0% of samples
+2026-03-26 22:16:45,627  WARNING     ⚠  Regime class 3 is only 2.4% of samples
+2026-03-26 22:16:45,628  INFO      [PROC] FOREXCOM_AUDNZDX_4H_20240405_20260326.csv
+2026-03-26 22:16:45,736  INFO        ✓  2966 windows × 29 features
+2026-03-26 22:16:45,737  INFO      [PROC] FOREXCOM_AUDUSDX_1D_20150101_20260326.csv
+2026-03-26 22:16:45,858  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:45,858  WARNING     ⚠  Regime class 5 is only 1.0% of samples
+2026-03-26 22:16:45,859  INFO      [PROC] FOREXCOM_AUDUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:45,976  WARNING     ✗  No valid windows produced for FOREXCOM_AUDUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:45,976  INFO      [PROC] FOREXCOM_AUDUSDX_1W_20150101_20260326.csv
+2026-03-26 22:16:46,035  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:46,036  INFO      [PROC] FOREXCOM_AUDUSDX_4H_20240405_20260326.csv
+2026-03-26 22:16:46,164  INFO        ✓  2966 windows × 29 features
+2026-03-26 22:16:46,164  WARNING     ⚠  Regime class 1 is only 0.1% of samples
+2026-03-26 22:16:46,165  WARNING     ⚠  Regime class 4 is only 0.8% of samples
+2026-03-26 22:16:46,165  INFO      [PROC] FOREXCOM_EURCHFX_1D_20150101_20260326.csv
+2026-03-26 22:16:46,248  INFO        ✓  2746 windows × 29 features
+2026-03-26 22:16:46,248  WARNING     ⚠  Regime class 1 is only 0.5% of samples
+2026-03-26 22:16:46,248  WARNING     ⚠  Regime class 4 is only 2.5% of samples
+2026-03-26 22:16:46,248  WARNING     ⚠  Regime class 5 is only 0.0% of samples
+2026-03-26 22:16:46,249  INFO      [PROC] FOREXCOM_EURCHFX_1H_20240405_20260326.csv
+2026-03-26 22:16:46,374  WARNING     ✗  No valid windows produced for FOREXCOM_EURCHFX_1H_20240405_20260326.csv
+2026-03-26 22:16:46,374  INFO      [PROC] FOREXCOM_EURCHFX_1W_20150101_20260326.csv
+2026-03-26 22:16:46,429  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:46,429  WARNING     ⚠  Regime class 5 is only 0.7% of samples
+2026-03-26 22:16:46,430  INFO      [PROC] FOREXCOM_EURCHFX_4H_20240405_20260326.csv
+2026-03-26 22:16:46,529  INFO        ✓  2958 windows × 29 features
+2026-03-26 22:16:46,529  INFO      [PROC] FOREXCOM_EURGBPX_1D_20150101_20260326.csv
+2026-03-26 22:16:46,644  INFO        ✓  2746 windows × 29 features
+2026-03-26 22:16:46,645  WARNING     ⚠  Regime class 1 is only 2.0% of samples
+2026-03-26 22:16:46,645  WARNING     ⚠  Regime class 5 is only 0.2% of samples
+2026-03-26 22:16:46,645  INFO      [PROC] FOREXCOM_EURGBPX_1H_20240405_20260326.csv
+2026-03-26 22:16:46,766  WARNING     ✗  No valid windows produced for FOREXCOM_EURGBPX_1H_20240405_20260326.csv
+2026-03-26 22:16:46,766  INFO      [PROC] FOREXCOM_EURGBPX_1W_20150101_20260326.csv
+2026-03-26 22:16:46,820  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:46,821  WARNING     ⚠  Regime class 2 is only 2.4% of samples
+2026-03-26 22:16:46,821  WARNING     ⚠  Regime class 5 is only 4.4% of samples
+2026-03-26 22:16:46,821  INFO      [PROC] FOREXCOM_EURGBPX_4H_20240405_20260326.csv
+2026-03-26 22:16:46,919  INFO        ✓  2960 windows × 29 features
+2026-03-26 22:16:46,920  INFO      [PROC] FOREXCOM_EURUSDX_1D_20150101_20260326.csv
+2026-03-26 22:16:47,018  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:47,019  WARNING     ⚠  Regime class 1 is only 4.1% of samples
+2026-03-26 22:16:47,020  INFO      [PROC] FOREXCOM_EURUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,161  WARNING     ✗  No valid windows produced for FOREXCOM_EURUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,161  INFO      [PROC] FOREXCOM_EURUSDX_1W_20150101_20260326.csv
+2026-03-26 22:16:47,212  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:47,212  WARNING     ⚠  Regime class 0 is only 2.0% of samples
+2026-03-26 22:16:47,212  WARNING     ⚠  Regime class 3 is only 0.7% of samples
+2026-03-26 22:16:47,213  WARNING     ⚠  Regime class 5 is only 4.4% of samples
+2026-03-26 22:16:47,213  INFO      [PROC] FOREXCOM_EURUSDX_4H_20240405_20260326.csv
+2026-03-26 22:16:47,309  INFO        ✓  2957 windows × 29 features
+2026-03-26 22:16:47,310  INFO      [PROC] FOREXCOM_GBPJPYX_1D_20150101_20260326.csv
+2026-03-26 22:16:47,404  INFO        ✓  2746 windows × 29 features
+2026-03-26 22:16:47,404  WARNING     ⚠  Regime class 5 is only 1.1% of samples
+2026-03-26 22:16:47,404  INFO      [PROC] FOREXCOM_GBPJPYX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,531  WARNING     ✗  No valid windows produced for FOREXCOM_GBPJPYX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,531  INFO      [PROC] FOREXCOM_GBPJPYX_1W_20150101_20260326.csv
+2026-03-26 22:16:47,585  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:47,585  INFO      [PROC] FOREXCOM_GBPJPYX_4H_20240405_20260326.csv
+2026-03-26 22:16:47,697  INFO        ✓  2958 windows × 29 features
+2026-03-26 22:16:47,697  WARNING     ⚠  Regime class 4 is only 0.6% of samples
+2026-03-26 22:16:47,698  INFO      [PROC] FOREXCOM_GBPUSDX_1D_20150101_20260326.csv
+2026-03-26 22:16:47,810  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:47,810  WARNING     ⚠  Regime class 5 is only 0.8% of samples
+2026-03-26 22:16:47,811  INFO      [PROC] FOREXCOM_GBPUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,967  WARNING     ✗  No valid windows produced for FOREXCOM_GBPUSDX_1H_20240405_20260326.csv
+2026-03-26 22:16:47,967  INFO      [PROC] FOREXCOM_GBPUSDX_1W_20150101_20260326.csv
+2026-03-26 22:16:48,021  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:48,021  WARNING     ⚠  Regime class 2 is only 2.7% of samples
+2026-03-26 22:16:48,021  INFO      [PROC] FOREXCOM_GBPUSDX_4H_20240405_20260326.csv
+2026-03-26 22:16:48,122  INFO        ✓  2957 windows × 29 features
+2026-03-26 22:16:48,123  INFO      [PROC] FOREXCOM_USDCADX_1D_20150101_20260326.csv
+2026-03-26 22:16:48,207  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:48,207  WARNING     ⚠  Regime class 1 is only 2.8% of samples
+2026-03-26 22:16:48,208  INFO      [PROC] FOREXCOM_USDCADX_1H_20240405_20260326.csv
+2026-03-26 22:16:48,337  WARNING     ✗  No valid windows produced for FOREXCOM_USDCADX_1H_20240405_20260326.csv
+2026-03-26 22:16:48,337  INFO      [PROC] FOREXCOM_USDCADX_1W_20150101_20260326.csv
+2026-03-26 22:16:48,434  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:48,435  WARNING     ⚠  Regime class 0 is only 4.2% of samples
+2026-03-26 22:16:48,435  WARNING     ⚠  Regime class 3 is only 4.6% of samples
+2026-03-26 22:16:48,435  INFO      [PROC] FOREXCOM_USDCADX_4H_20240405_20260326.csv
+2026-03-26 22:16:48,570  INFO        ✓  2966 windows × 29 features
+2026-03-26 22:16:48,570  INFO      [PROC] FOREXCOM_USDCHFX_1D_20150101_20260326.csv
+2026-03-26 22:16:48,666  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:48,667  WARNING     ⚠  Regime class 1 is only 3.4% of samples
+2026-03-26 22:16:48,667  INFO      [PROC] FOREXCOM_USDCHFX_1H_20240405_20260326.csv
+2026-03-26 22:16:48,800  WARNING     ✗  No valid windows produced for FOREXCOM_USDCHFX_1H_20240405_20260326.csv
+2026-03-26 22:16:48,801  INFO      [PROC] FOREXCOM_USDCHFX_1W_20150101_20260326.csv
+2026-03-26 22:16:48,856  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:48,856  WARNING     ⚠  Regime class 0 is only 1.2% of samples
+2026-03-26 22:16:48,856  WARNING     ⚠  Regime class 5 is only 1.7% of samples
+2026-03-26 22:16:48,856  INFO      [PROC] FOREXCOM_USDCHFX_4H_20240405_20260326.csv
+2026-03-26 22:16:48,995  INFO        ✓  2958 windows × 29 features
+2026-03-26 22:16:48,996  WARNING     ⚠  Regime class 4 is only 0.2% of samples
+2026-03-26 22:16:48,997  INFO      [PROC] FOREXCOM_USDJPYX_1D_20150101_20260326.csv
+2026-03-26 22:16:49,165  INFO        ✓  2745 windows × 29 features
+2026-03-26 22:16:49,166  INFO      [PROC] FOREXCOM_USDJPYX_1H_20240405_20260326.csv
+2026-03-26 22:16:49,285  WARNING     ✗  No valid windows produced for FOREXCOM_USDJPYX_1H_20240405_20260326.csv
+2026-03-26 22:16:49,286  INFO      [PROC] FOREXCOM_USDJPYX_1W_20150101_20260326.csv
+2026-03-26 22:16:49,336  INFO        ✓  409 windows × 29 features
+2026-03-26 22:16:49,336  WARNING     ⚠  Regime class 0 is only 0.5% of samples
+2026-03-26 22:16:49,336  WARNING     ⚠  Regime class 2 is only 1.5% of samples
+2026-03-26 22:16:49,337  INFO      [PROC] FOREXCOM_USDJPYX_4H_20240405_20260326.csv
+2026-03-26 22:16:49,439  INFO        ✓  2950 windows × 29 features
+2026-03-26 22:16:49,439  WARNING     ⚠  Regime class 4 is only 0.4% of samples
+2026-03-26 22:16:49,440  INFO      [PROC] FTSE_FTSE_1D_20150101_20260326.csv
+2026-03-26 22:16:49,550  INFO        ✓  2659 windows × 29 features
+2026-03-26 22:16:49,551  WARNING     ⚠  Regime class 2 is only 0.5% of samples
+2026-03-26 22:16:49,551  WARNING     ⚠  Regime class 5 is only 1.8% of samples
+2026-03-26 22:16:49,551  INFO      [PROC] FTSE_FTSE_1H_20240405_20260326.csv
+2026-03-26 22:16:49,625  WARNING     ✗  No valid windows produced for FTSE_FTSE_1H_20240405_20260326.csv
+2026-03-26 22:16:49,626  INFO      [PROC] FTSE_FTSE_1W_20150101_20260326.csv
+2026-03-26 22:16:49,681  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:49,682  INFO      [PROC] FTSE_FTSE_4H_20240405_20260326.csv
+2026-03-26 22:16:49,752  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:49,752  WARNING     ⚠  Regime class 1 is only 0.4% of samples
+2026-03-26 22:16:49,752  WARNING     ⚠  Regime class 4 is only 3.2% of samples
+2026-03-26 22:16:49,752  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:49,753  INFO      [PROC] HSI_HSI_1D_20150101_20260326.csv
+2026-03-26 22:16:49,834  INFO        ✓  2584 windows × 29 features
+2026-03-26 22:16:49,835  WARNING     ⚠  Regime class 0 is only 2.2% of samples
+2026-03-26 22:16:49,835  WARNING     ⚠  Regime class 2 is only 1.4% of samples
+2026-03-26 22:16:49,835  INFO      [PROC] HSI_HSI_1H_20240405_20260326.csv
+2026-03-26 22:16:49,902  WARNING     ✗  No valid windows produced for HSI_HSI_1H_20240405_20260326.csv
+2026-03-26 22:16:49,903  INFO      [PROC] HSI_HSI_1W_20150101_20260326.csv
+2026-03-26 22:16:49,979  WARNING     ✗  No valid windows produced for HSI_HSI_1W_20150101_20260326.csv
+2026-03-26 22:16:49,980  INFO      [PROC] HSI_HSI_4H_20240405_20260326.csv
+2026-03-26 22:16:50,031  WARNING     ✗  No valid windows produced for HSI_HSI_4H_20240405_20260326.csv
+2026-03-26 22:16:50,031  INFO      [PROC] ICE_BZF_1D_20150101_20260326.csv
+2026-03-26 22:16:50,116  INFO        ✓  2646 windows × 29 features
+2026-03-26 22:16:50,116  INFO      [PROC] ICE_BZF_1H_20240405_20260326.csv
+2026-03-26 22:16:50,262  INFO        ✓  2909 windows × 29 features
+2026-03-26 22:16:50,262  WARNING     ⚠  Regime class 5 is only 1.6% of samples
+2026-03-26 22:16:50,263  INFO      [PROC] ICE_BZF_1W_20150101_20260326.csv
+2026-03-26 22:16:50,348  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:50,348  INFO      [PROC] ICE_BZF_4H_20240405_20260326.csv
+2026-03-26 22:16:50,450  INFO        ✓  2866 windows × 29 features
+2026-03-26 22:16:50,450  WARNING     ⚠  Regime class 2 is only 1.7% of samples
+2026-03-26 22:16:50,451  INFO      [PROC] LSE_AZNL_1D_20150101_20260326.csv
+2026-03-26 22:16:50,551  INFO        ✓  2660 windows × 29 features
+2026-03-26 22:16:50,552  INFO      [PROC] LSE_AZNL_1H_20240405_20260326.csv
+2026-03-26 22:16:50,627  WARNING     ✗  No valid windows produced for LSE_AZNL_1H_20240405_20260326.csv
+2026-03-26 22:16:50,628  INFO      [PROC] LSE_AZNL_1W_20150101_20260326.csv
+2026-03-26 22:16:50,689  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:50,689  INFO      [PROC] LSE_AZNL_4H_20240405_20260326.csv
+2026-03-26 22:16:50,788  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:50,788  WARNING     ⚠  Regime class 5 is only 1.5% of samples
+2026-03-26 22:16:50,789  INFO      [PROC] LSE_BPL_1D_20150101_20260326.csv
+2026-03-26 22:16:50,889  INFO        ✓  2659 windows × 29 features
+2026-03-26 22:16:50,890  INFO      [PROC] LSE_BPL_1H_20240405_20260326.csv
+2026-03-26 22:16:50,969  WARNING     ✗  No valid windows produced for LSE_BPL_1H_20240405_20260326.csv
+2026-03-26 22:16:50,969  INFO      [PROC] LSE_BPL_1W_20150101_20260326.csv
+2026-03-26 22:16:51,025  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:51,025  INFO      [PROC] LSE_BPL_4H_20240405_20260326.csv
+2026-03-26 22:16:51,094  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:51,094  WARNING     ⚠  Regime class 2 is only 0.6% of samples
+2026-03-26 22:16:51,094  WARNING     ⚠  Regime class 3 is only 3.4% of samples
+2026-03-26 22:16:51,094  WARNING     ⚠  Regime class 5 is only 3.0% of samples
+2026-03-26 22:16:51,095  INFO      [PROC] LSE_GSKL_1D_20150101_20260326.csv
+2026-03-26 22:16:51,193  INFO        ✓  2660 windows × 29 features
+2026-03-26 22:16:51,193  WARNING     ⚠  Regime class 2 is only 1.6% of samples
+2026-03-26 22:16:51,193  WARNING     ⚠  Regime class 3 is only 0.3% of samples
+2026-03-26 22:16:51,194  INFO      [PROC] LSE_GSKL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,274  WARNING     ✗  No valid windows produced for LSE_GSKL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,274  INFO      [PROC] LSE_GSKL_1W_20150101_20260326.csv
+2026-03-26 22:16:51,327  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:51,328  INFO      [PROC] LSE_GSKL_4H_20240405_20260326.csv
+2026-03-26 22:16:51,393  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:51,393  WARNING     ⚠  Regime class 5 is only 1.4% of samples
+2026-03-26 22:16:51,394  INFO      [PROC] LSE_HSBAL_1D_20150101_20260326.csv
+2026-03-26 22:16:51,499  INFO        ✓  2660 windows × 29 features
+2026-03-26 22:16:51,499  WARNING     ⚠  Regime class 0 is only 0.1% of samples
+2026-03-26 22:16:51,499  WARNING     ⚠  Regime class 3 is only 0.3% of samples
+2026-03-26 22:16:51,500  INFO      [PROC] LSE_HSBAL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,579  WARNING     ✗  No valid windows produced for LSE_HSBAL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,579  INFO      [PROC] LSE_HSBAL_1W_20150101_20260326.csv
+2026-03-26 22:16:51,644  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:51,644  INFO      [PROC] LSE_HSBAL_4H_20240405_20260326.csv
+2026-03-26 22:16:51,723  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:51,723  WARNING     ⚠  Regime class 2 is only 0.4% of samples
+2026-03-26 22:16:51,723  WARNING     ⚠  Regime class 5 is only 2.7% of samples
+2026-03-26 22:16:51,723  INFO      [PROC] LSE_SHELL_1D_20150101_20260326.csv
+2026-03-26 22:16:51,822  INFO        ✓  2660 windows × 29 features
+2026-03-26 22:16:51,822  WARNING     ⚠  Regime class 3 is only 0.3% of samples
+2026-03-26 22:16:51,823  INFO      [PROC] LSE_SHELL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,899  WARNING     ✗  No valid windows produced for LSE_SHELL_1H_20240405_20260326.csv
+2026-03-26 22:16:51,900  INFO      [PROC] LSE_SHELL_1W_20150101_20260326.csv
+2026-03-26 22:16:51,957  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:51,958  INFO      [PROC] LSE_SHELL_4H_20240405_20260326.csv
+2026-03-26 22:16:52,060  INFO        ✓  1314 windows × 29 features
+2026-03-26 22:16:52,060  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:52,060  WARNING     ⚠  Regime class 5 is only 1.1% of samples
+2026-03-26 22:16:52,061  INFO      [PROC] NIKKEI_N225_1D_20150101_20260326.csv
+2026-03-26 22:16:52,148  INFO        ✓  2564 windows × 29 features
+2026-03-26 22:16:52,148  WARNING     ⚠  Regime class 2 is only 0.6% of samples
+2026-03-26 22:16:52,148  WARNING     ⚠  Regime class 5 is only 4.6% of samples
+2026-03-26 22:16:52,149  INFO      [PROC] NIKKEI_N225_1H_20240405_20260326.csv
+2026-03-26 22:16:52,215  WARNING     ✗  No valid windows produced for NIKKEI_N225_1H_20240405_20260326.csv
+2026-03-26 22:16:52,216  INFO      [PROC] NIKKEI_N225_1W_20150101_20260326.csv
+2026-03-26 22:16:52,265  WARNING     ✗  No valid windows produced for NIKKEI_N225_1W_20150101_20260326.csv
+2026-03-26 22:16:52,265  INFO      [PROC] NIKKEI_N225_4H_20240405_20260326.csv
+2026-03-26 22:16:52,321  WARNING     ✗  No valid windows produced for NIKKEI_N225_4H_20240405_20260326.csv
+2026-03-26 22:16:52,321  INFO      [PROC] NYMEX_CLF_1D_20150101_20260326.csv
+2026-03-26 22:16:52,408  INFO        ✓  2644 windows × 29 features
+2026-03-26 22:16:52,409  INFO      [PROC] NYMEX_CLF_1H_20240405_20260326.csv
+2026-03-26 22:16:52,551  INFO        ✓  2836 windows × 29 features
+2026-03-26 22:16:52,551  WARNING     ⚠  Regime class 1 is only 1.2% of samples
+2026-03-26 22:16:52,551  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:52,552  INFO      [PROC] NYMEX_CLF_1W_20150101_20260326.csv
+2026-03-26 22:16:52,603  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:52,603  INFO      [PROC] NYMEX_CLF_4H_20240405_20260326.csv
+2026-03-26 22:16:52,704  INFO        ✓  2847 windows × 29 features
+2026-03-26 22:16:52,704  WARNING     ⚠  Regime class 2 is only 1.8% of samples
+2026-03-26 22:16:52,704  WARNING     ⚠  Regime class 5 is only 4.0% of samples
+2026-03-26 22:16:52,705  INFO      [PROC] NYMEX_NGF_1D_20150101_20260326.csv
+2026-03-26 22:16:52,804  INFO        ✓  2646 windows × 29 features
+2026-03-26 22:16:52,804  WARNING     ⚠  Regime class 1 is only 3.0% of samples
+2026-03-26 22:16:52,805  WARNING     ⚠  Regime class 4 is only 4.5% of samples
+2026-03-26 22:16:52,805  INFO      [PROC] NYMEX_NGF_1H_20240405_20260326.csv
+2026-03-26 22:16:52,959  INFO        ✓  2835 windows × 29 features
+2026-03-26 22:16:52,959  WARNING     ⚠  Regime class 5 is only 0.2% of samples
+2026-03-26 22:16:52,960  INFO      [PROC] NYMEX_NGF_1W_20150101_20260326.csv
+2026-03-26 22:16:53,015  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:53,015  INFO      [PROC] NYMEX_NGF_4H_20240405_20260326.csv
+2026-03-26 22:16:53,116  INFO        ✓  2807 windows × 29 features
+2026-03-26 22:16:53,117  INFO      [PROC] NYSE_AAPL_1D_20150101_20260326.csv
+2026-03-26 22:16:53,208  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:53,208  WARNING     ⚠  Regime class 3 is only 1.1% of samples
+2026-03-26 22:16:53,209  INFO      [PROC] NYSE_AAPL_1H_20240405_20260326.csv
+2026-03-26 22:16:53,323  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:53,323  WARNING     ⚠  Regime class 1 is only 1.2% of samples
+2026-03-26 22:16:53,323  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:53,323  WARNING     ⚠  Regime class 5 is only 0.9% of samples
+2026-03-26 22:16:53,324  INFO      [PROC] NYSE_AAPL_1W_20150101_20260326.csv
+2026-03-26 22:16:53,417  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:53,417  INFO      [PROC] NYSE_AAPL_4H_20240405_20260326.csv
+2026-03-26 22:16:53,486  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:53,486  WARNING     ⚠  Regime class 0 is only 4.0% of samples
+2026-03-26 22:16:53,486  WARNING     ⚠  Regime class 2 is only 0.9% of samples
+2026-03-26 22:16:53,486  WARNING     ⚠  Regime class 5 is only 2.8% of samples
+2026-03-26 22:16:53,487  INFO      [PROC] NYSE_AMZN_1D_20150101_20260326.csv
+2026-03-26 22:16:53,582  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:53,582  WARNING     ⚠  Regime class 0 is only 0.6% of samples
+2026-03-26 22:16:53,582  WARNING     ⚠  Regime class 3 is only 0.4% of samples
+2026-03-26 22:16:53,583  INFO      [PROC] NYSE_AMZN_1H_20240405_20260326.csv
+2026-03-26 22:16:53,693  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:53,693  WARNING     ⚠  Regime class 1 is only 2.9% of samples
+2026-03-26 22:16:53,693  WARNING     ⚠  Regime class 2 is only 0.2% of samples
+2026-03-26 22:16:53,693  WARNING     ⚠  Regime class 5 is only 1.3% of samples
+2026-03-26 22:16:53,694  INFO      [PROC] NYSE_AMZN_1W_20150101_20260326.csv
+2026-03-26 22:16:53,754  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:53,754  INFO      [PROC] NYSE_AMZN_4H_20240405_20260326.csv
+2026-03-26 22:16:53,816  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:53,816  WARNING     ⚠  Regime class 0 is only 1.7% of samples
+2026-03-26 22:16:53,816  WARNING     ⚠  Regime class 2 is only 0.8% of samples
+2026-03-26 22:16:53,816  WARNING     ⚠  Regime class 3 is only 4.9% of samples
+2026-03-26 22:16:53,817  INFO      [PROC] NYSE_BAC_1D_20150101_20260326.csv
+2026-03-26 22:16:53,913  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:53,914  INFO      [PROC] NYSE_BAC_1H_20240405_20260326.csv
+2026-03-26 22:16:54,082  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:54,083  WARNING     ⚠  Regime class 1 is only 1.1% of samples
+2026-03-26 22:16:54,083  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:54,083  WARNING     ⚠  Regime class 5 is only 0.8% of samples
+2026-03-26 22:16:54,084  INFO      [PROC] NYSE_BAC_1W_20150101_20260326.csv
+2026-03-26 22:16:54,139  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:54,139  INFO      [PROC] NYSE_BAC_4H_20240405_20260326.csv
+2026-03-26 22:16:54,210  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:54,211  WARNING     ⚠  Regime class 0 is only 3.0% of samples
+2026-03-26 22:16:54,211  WARNING     ⚠  Regime class 2 is only 1.2% of samples
+2026-03-26 22:16:54,211  WARNING     ⚠  Regime class 5 is only 2.4% of samples
+2026-03-26 22:16:54,211  INFO      [PROC] NYSE_CVX_1D_20150101_20260326.csv
+2026-03-26 22:16:54,311  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:54,312  WARNING     ⚠  Regime class 0 is only 0.1% of samples
+2026-03-26 22:16:54,312  WARNING     ⚠  Regime class 3 is only 0.2% of samples
+2026-03-26 22:16:54,313  INFO      [PROC] NYSE_CVX_1H_20240405_20260326.csv
+2026-03-26 22:16:54,443  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:54,443  WARNING     ⚠  Regime class 1 is only 0.7% of samples
+2026-03-26 22:16:54,443  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:54,444  INFO      [PROC] NYSE_CVX_1W_20150101_20260326.csv
+2026-03-26 22:16:54,519  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:54,520  INFO      [PROC] NYSE_CVX_4H_20240405_20260326.csv
+2026-03-26 22:16:54,586  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:54,586  WARNING     ⚠  Regime class 2 is only 0.9% of samples
+2026-03-26 22:16:54,586  WARNING     ⚠  Regime class 5 is only 1.6% of samples
+2026-03-26 22:16:54,587  INFO      [PROC] NYSE_GOOGL_1D_20150101_20260326.csv
+2026-03-26 22:16:54,680  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:54,680  WARNING     ⚠  Regime class 0 is only 0.2% of samples
+2026-03-26 22:16:54,680  WARNING     ⚠  Regime class 3 is only 1.1% of samples
+2026-03-26 22:16:54,681  INFO      [PROC] NYSE_GOOGL_1H_20240405_20260326.csv
+2026-03-26 22:16:54,794  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:54,794  WARNING     ⚠  Regime class 1 is only 1.9% of samples
+2026-03-26 22:16:54,794  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:54,795  INFO      [PROC] NYSE_GOOGL_1W_20150101_20260326.csv
+2026-03-26 22:16:54,848  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:54,849  INFO      [PROC] NYSE_GOOGL_4H_20240405_20260326.csv
+2026-03-26 22:16:54,914  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:54,914  WARNING     ⚠  Regime class 0 is only 1.3% of samples
+2026-03-26 22:16:54,914  WARNING     ⚠  Regime class 3 is only 4.3% of samples
+2026-03-26 22:16:54,914  WARNING     ⚠  Regime class 5 is only 3.7% of samples
+2026-03-26 22:16:54,915  INFO      [PROC] NYSE_JNJ_1D_20150101_20260326.csv
+2026-03-26 22:16:55,015  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:55,015  WARNING     ⚠  Regime class 0 is only 1.7% of samples
+2026-03-26 22:16:55,015  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:55,015  WARNING     ⚠  Regime class 5 is only 3.2% of samples
+2026-03-26 22:16:55,016  INFO      [PROC] NYSE_JNJ_1H_20240405_20260326.csv
+2026-03-26 22:16:55,126  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:55,126  WARNING     ⚠  Regime class 1 is only 0.5% of samples
+2026-03-26 22:16:55,127  WARNING     ⚠  Regime class 4 is only 1.6% of samples
+2026-03-26 22:16:55,127  INFO      [PROC] NYSE_JNJ_1W_20150101_20260326.csv
+2026-03-26 22:16:55,180  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:55,180  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:55,181  INFO      [PROC] NYSE_JNJ_4H_20240405_20260326.csv
+2026-03-26 22:16:55,247  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:55,248  WARNING     ⚠  Regime class 5 is only 0.7% of samples
+2026-03-26 22:16:55,248  INFO      [PROC] NYSE_JPM_1D_20150101_20260326.csv
+2026-03-26 22:16:55,352  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:55,352  WARNING     ⚠  Regime class 0 is only 0.2% of samples
+2026-03-26 22:16:55,352  WARNING     ⚠  Regime class 3 is only 0.2% of samples
+2026-03-26 22:16:55,353  INFO      [PROC] NYSE_JPM_1H_20240405_20260326.csv
+2026-03-26 22:16:55,527  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:55,528  WARNING     ⚠  Regime class 1 is only 0.9% of samples
+2026-03-26 22:16:55,528  WARNING     ⚠  Regime class 2 is only 0.2% of samples
+2026-03-26 22:16:55,528  WARNING     ⚠  Regime class 5 is only 0.6% of samples
+2026-03-26 22:16:55,529  INFO      [PROC] NYSE_JPM_1W_20150101_20260326.csv
+2026-03-26 22:16:55,583  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:55,584  INFO      [PROC] NYSE_JPM_4H_20240405_20260326.csv
+2026-03-26 22:16:55,651  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:55,651  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:55,651  WARNING     ⚠  Regime class 5 is only 1.8% of samples
+2026-03-26 22:16:55,651  INFO      [PROC] NYSE_META_1D_20150101_20260326.csv
+2026-03-26 22:16:55,751  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:55,751  WARNING     ⚠  Regime class 3 is only 0.3% of samples
+2026-03-26 22:16:55,752  INFO      [PROC] NYSE_META_1H_20240405_20260326.csv
+2026-03-26 22:16:55,866  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:55,866  WARNING     ⚠  Regime class 1 is only 4.3% of samples
+2026-03-26 22:16:55,866  WARNING     ⚠  Regime class 2 is only 0.5% of samples
+2026-03-26 22:16:55,866  WARNING     ⚠  Regime class 5 is only 0.7% of samples
+2026-03-26 22:16:55,867  INFO      [PROC] NYSE_META_1W_20150101_20260326.csv
+2026-03-26 22:16:55,921  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:55,922  INFO      [PROC] NYSE_META_4H_20240405_20260326.csv
+2026-03-26 22:16:56,035  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:56,035  WARNING     ⚠  Regime class 0 is only 1.4% of samples
+2026-03-26 22:16:56,035  WARNING     ⚠  Regime class 2 is only 0.8% of samples
+2026-03-26 22:16:56,035  WARNING     ⚠  Regime class 3 is only 0.8% of samples
+2026-03-26 22:16:56,036  INFO      [PROC] NYSE_MSFT_1D_20150101_20260326.csv
+2026-03-26 22:16:56,155  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:56,156  WARNING     ⚠  Regime class 0 is only 0.1% of samples
+2026-03-26 22:16:56,156  WARNING     ⚠  Regime class 3 is only 1.1% of samples
+2026-03-26 22:16:56,156  INFO      [PROC] NYSE_MSFT_1H_20240405_20260326.csv
+2026-03-26 22:16:56,284  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:56,284  WARNING     ⚠  Regime class 1 is only 1.2% of samples
+2026-03-26 22:16:56,285  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:56,286  INFO      [PROC] NYSE_MSFT_1W_20150101_20260326.csv
+2026-03-26 22:16:56,338  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:56,339  INFO      [PROC] NYSE_MSFT_4H_20240405_20260326.csv
+2026-03-26 22:16:56,402  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:56,402  WARNING     ⚠  Regime class 5 is only 2.3% of samples
+2026-03-26 22:16:56,402  INFO      [PROC] NYSE_NVDA_1D_20150101_20260326.csv
+2026-03-26 22:16:56,499  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:56,499  WARNING     ⚠  Regime class 1 is only 3.5% of samples
+2026-03-26 22:16:56,500  INFO      [PROC] NYSE_NVDA_1H_20240405_20260326.csv
+2026-03-26 22:16:56,604  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:56,604  WARNING     ⚠  Regime class 2 is only 0.6% of samples
+2026-03-26 22:16:56,604  WARNING     ⚠  Regime class 5 is only 3.6% of samples
+2026-03-26 22:16:56,605  INFO      [PROC] NYSE_NVDA_1W_20150101_20260326.csv
+2026-03-26 22:16:56,659  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:56,660  INFO      [PROC] NYSE_NVDA_4H_20240405_20260326.csv
+2026-03-26 22:16:56,754  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:56,754  WARNING     ⚠  Regime class 0 is only 0.2% of samples
+2026-03-26 22:16:56,755  WARNING     ⚠  Regime class 2 is only 4.3% of samples
+2026-03-26 22:16:56,755  INFO      [PROC] NYSE_PG_1D_20150101_20260326.csv
+2026-03-26 22:16:56,849  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:56,849  WARNING     ⚠  Regime class 0 is only 3.4% of samples
+2026-03-26 22:16:56,850  WARNING     ⚠  Regime class 2 is only 1.4% of samples
+2026-03-26 22:16:56,850  WARNING     ⚠  Regime class 5 is only 2.6% of samples
+2026-03-26 22:16:56,850  INFO      [PROC] NYSE_PG_1H_20240405_20260326.csv
+2026-03-26 22:16:56,965  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:56,966  WARNING     ⚠  Regime class 4 is only 1.8% of samples
+2026-03-26 22:16:56,966  INFO      [PROC] NYSE_PG_1W_20150101_20260326.csv
+2026-03-26 22:16:57,025  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:57,025  WARNING     ⚠  Regime class 4 is only 2.5% of samples
+2026-03-26 22:16:57,026  INFO      [PROC] NYSE_PG_4H_20240405_20260326.csv
+2026-03-26 22:16:57,110  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:57,110  INFO      [PROC] NYSE_TSLA_1D_20150101_20260326.csv
+2026-03-26 22:16:57,209  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:57,209  WARNING     ⚠  Regime class 1 is only 1.2% of samples
+2026-03-26 22:16:57,209  WARNING     ⚠  Regime class 4 is only 1.9% of samples
+2026-03-26 22:16:57,210  INFO      [PROC] NYSE_TSLA_1H_20240405_20260326.csv
+2026-03-26 22:16:57,325  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:57,326  WARNING     ⚠  Regime class 0 is only 2.3% of samples
+2026-03-26 22:16:57,326  WARNING     ⚠  Regime class 2 is only 1.2% of samples
+2026-03-26 22:16:57,327  INFO      [PROC] NYSE_TSLA_1W_20150101_20260326.csv
+2026-03-26 22:16:57,392  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:57,392  INFO      [PROC] NYSE_TSLA_4H_20240405_20260326.csv
+2026-03-26 22:16:57,458  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:57,459  INFO      [PROC] NYSE_UNH_1D_20150101_20260326.csv
+2026-03-26 22:16:57,555  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:57,555  WARNING     ⚠  Regime class 0 is only 0.5% of samples
+2026-03-26 22:16:57,555  WARNING     ⚠  Regime class 3 is only 0.5% of samples
+2026-03-26 22:16:57,556  INFO      [PROC] NYSE_UNH_1H_20240405_20260326.csv
+2026-03-26 22:16:57,667  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:57,668  WARNING     ⚠  Regime class 1 is only 1.4% of samples
+2026-03-26 22:16:57,668  WARNING     ⚠  Regime class 5 is only 1.4% of samples
+2026-03-26 22:16:57,669  INFO      [PROC] NYSE_UNH_1W_20150101_20260326.csv
+2026-03-26 22:16:57,729  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:57,729  INFO      [PROC] NYSE_UNH_4H_20240405_20260326.csv
+2026-03-26 22:16:57,796  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:57,797  WARNING     ⚠  Regime class 0 is only 1.2% of samples
+2026-03-26 22:16:57,797  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:57,797  WARNING     ⚠  Regime class 3 is only 2.4% of samples
+2026-03-26 22:16:57,797  INFO      [PROC] NYSE_V_1D_20150101_20260326.csv
+2026-03-26 22:16:57,887  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:57,888  WARNING     ⚠  Regime class 0 is only 0.5% of samples
+2026-03-26 22:16:57,888  WARNING     ⚠  Regime class 3 is only 2.5% of samples
+2026-03-26 22:16:57,888  INFO      [PROC] NYSE_V_1H_20240405_20260326.csv
+2026-03-26 22:16:58,003  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:58,004  WARNING     ⚠  Regime class 1 is only 0.3% of samples
+2026-03-26 22:16:58,004  WARNING     ⚠  Regime class 4 is only 3.6% of samples
+2026-03-26 22:16:58,004  WARNING     ⚠  Regime class 5 is only 0.0% of samples
+2026-03-26 22:16:58,005  INFO      [PROC] NYSE_V_1W_20150101_20260326.csv
+2026-03-26 22:16:58,059  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:58,060  WARNING     ⚠  Regime class 4 is only 0.5% of samples
+2026-03-26 22:16:58,060  INFO      [PROC] NYSE_V_4H_20240405_20260326.csv
+2026-03-26 22:16:58,126  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:58,126  WARNING     ⚠  Regime class 5 is only 1.5% of samples
+2026-03-26 22:16:58,126  INFO      [PROC] NYSE_XOM_1D_20150101_20260326.csv
+2026-03-26 22:16:58,249  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:58,250  WARNING     ⚠  Regime class 0 is only 0.9% of samples
+2026-03-26 22:16:58,250  WARNING     ⚠  Regime class 3 is only 3.0% of samples
+2026-03-26 22:16:58,251  INFO      [PROC] NYSE_XOM_1H_20240405_20260326.csv
+2026-03-26 22:16:58,374  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:58,375  WARNING     ⚠  Regime class 1 is only 0.4% of samples
+2026-03-26 22:16:58,375  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:16:58,376  INFO      [PROC] NYSE_XOM_1W_20150101_20260326.csv
+2026-03-26 22:16:58,437  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:58,438  INFO      [PROC] NYSE_XOM_4H_20240405_20260326.csv
+2026-03-26 22:16:58,503  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:58,504  WARNING     ⚠  Regime class 5 is only 2.0% of samples
+2026-03-26 22:16:58,504  INFO      [PROC] SP500_GSPC_1D_20150101_20260326.csv
+2026-03-26 22:16:58,601  INFO        ✓  2645 windows × 29 features
+2026-03-26 22:16:58,602  WARNING     ⚠  Regime class 2 is only 0.2% of samples
+2026-03-26 22:16:58,602  WARNING     ⚠  Regime class 5 is only 3.7% of samples
+2026-03-26 22:16:58,603  INFO      [PROC] SP500_GSPC_1H_20240405_20260326.csv
+2026-03-26 22:16:58,712  INFO        ✓  3256 windows × 29 features
+2026-03-26 22:16:58,712  WARNING     ⚠  Regime class 1 is only 0.6% of samples
+2026-03-26 22:16:58,712  WARNING     ⚠  Regime class 4 is only 1.4% of samples
+2026-03-26 22:16:58,712  WARNING     ⚠  Regime class 5 is only 0.0% of samples
+2026-03-26 22:16:58,713  INFO      [PROC] SP500_GSPC_1W_20150101_20260326.csv
+2026-03-26 22:16:58,772  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:58,773  INFO      [PROC] SP500_GSPC_4H_20240405_20260326.csv
+2026-03-26 22:16:58,892  INFO        ✓  973 windows × 29 features
+2026-03-26 22:16:58,893  WARNING     ⚠  Regime class 1 is only 1.8% of samples
+2026-03-26 22:16:58,893  WARNING     ⚠  Regime class 5 is only 1.3% of samples
+2026-03-26 22:16:58,893  INFO      [PROC] TSX_CNRTO_1D_20150101_20260326.csv
+2026-03-26 22:16:58,984  INFO        ✓  2640 windows × 29 features
+2026-03-26 22:16:58,984  WARNING     ⚠  Regime class 0 is only 0.2% of samples
+2026-03-26 22:16:58,984  WARNING     ⚠  Regime class 2 is only 1.9% of samples
+2026-03-26 22:16:58,984  WARNING     ⚠  Regime class 3 is only 0.1% of samples
+2026-03-26 22:16:58,985  WARNING     ⚠  Regime class 5 is only 4.8% of samples
+2026-03-26 22:16:58,985  INFO      [PROC] TSX_CNRTO_1H_20240405_20260326.csv
+2026-03-26 22:16:59,096  INFO        ✓  3275 windows × 29 features
+2026-03-26 22:16:59,096  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:59,096  WARNING     ⚠  Regime class 4 is only 3.3% of samples
+2026-03-26 22:16:59,097  INFO      [PROC] TSX_CNRTO_1W_20150101_20260326.csv
+2026-03-26 22:16:59,154  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:59,155  INFO      [PROC] TSX_CNRTO_4H_20240405_20260326.csv
+2026-03-26 22:16:59,270  INFO        ✓  981 windows × 29 features
+2026-03-26 22:16:59,271  WARNING     ⚠  Regime class 5 is only 0.9% of samples
+2026-03-26 22:16:59,272  INFO      [PROC] TSX_MFCTO_1D_20150101_20260326.csv
+2026-03-26 22:16:59,417  INFO        ✓  2640 windows × 29 features
+2026-03-26 22:16:59,417  WARNING     ⚠  Regime class 0 is only 0.3% of samples
+2026-03-26 22:16:59,417  WARNING     ⚠  Regime class 2 is only 3.9% of samples
+2026-03-26 22:16:59,417  WARNING     ⚠  Regime class 3 is only 0.1% of samples
+2026-03-26 22:16:59,418  INFO      [PROC] TSX_MFCTO_1H_20240405_20260326.csv
+2026-03-26 22:16:59,583  INFO        ✓  3275 windows × 29 features
+2026-03-26 22:16:59,583  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:59,583  WARNING     ⚠  Regime class 4 is only 4.4% of samples
+2026-03-26 22:16:59,583  WARNING     ⚠  Regime class 5 is only 0.3% of samples
+2026-03-26 22:16:59,584  INFO      [PROC] TSX_MFCTO_1W_20150101_20260326.csv
+2026-03-26 22:16:59,642  INFO        ✓  408 windows × 29 features
+2026-03-26 22:16:59,643  INFO      [PROC] TSX_MFCTO_4H_20240405_20260326.csv
+2026-03-26 22:16:59,710  INFO        ✓  981 windows × 29 features
+2026-03-26 22:16:59,710  WARNING     ⚠  Regime class 2 is only 0.3% of samples
+2026-03-26 22:16:59,710  WARNING     ⚠  Regime class 5 is only 1.6% of samples
+2026-03-26 22:16:59,711  INFO      [PROC] TSX_RYTO_1D_20150101_20260326.csv
+2026-03-26 22:16:59,817  INFO        ✓  2640 windows × 29 features
+2026-03-26 22:16:59,817  WARNING     ⚠  Regime class 2 is only 2.0% of samples
+2026-03-26 22:16:59,818  WARNING     ⚠  Regime class 5 is only 2.0% of samples
+2026-03-26 22:16:59,818  INFO      [PROC] TSX_RYTO_1H_20240405_20260326.csv
+2026-03-26 22:16:59,956  INFO        ✓  3275 windows × 29 features
+2026-03-26 22:16:59,956  WARNING     ⚠  Regime class 1 is only 0.2% of samples
+2026-03-26 22:16:59,956  WARNING     ⚠  Regime class 4 is only 1.6% of samples
+2026-03-26 22:16:59,957  INFO      [PROC] TSX_RYTO_1W_20150101_20260326.csv
+2026-03-26 22:17:00,014  INFO        ✓  408 windows × 29 features
+2026-03-26 22:17:00,015  INFO      [PROC] TSX_RYTO_4H_20240405_20260326.csv
+2026-03-26 22:17:00,090  INFO        ✓  981 windows × 29 features
+2026-03-26 22:17:00,090  WARNING     ⚠  Regime class 1 is only 1.9% of samples
+2026-03-26 22:17:00,090  WARNING     ⚠  Regime class 5 is only 0.5% of samples
+2026-03-26 22:17:00,091  INFO      [PROC] TSX_SUTO_1D_20150101_20260326.csv
+2026-03-26 22:17:00,184  INFO        ✓  2640 windows × 29 features
+2026-03-26 22:17:00,192  INFO      [PROC] TSX_SUTO_1H_20240405_20260326.csv
+2026-03-26 22:17:00,316  INFO        ✓  3275 windows × 29 features
+2026-03-26 22:17:00,316  WARNING     ⚠  Regime class 1 is only 1.3% of samples
+2026-03-26 22:17:00,317  WARNING     ⚠  Regime class 5 is only 0.4% of samples
+2026-03-26 22:17:00,317  INFO      [PROC] TSX_SUTO_1W_20150101_20260326.csv
+2026-03-26 22:17:00,373  INFO        ✓  408 windows × 29 features
+2026-03-26 22:17:00,374  INFO      [PROC] TSX_SUTO_4H_20240405_20260326.csv
+2026-03-26 22:17:00,442  INFO        ✓  981 windows × 29 features
+2026-03-26 22:17:00,442  WARNING     ⚠  Regime class 0 is only 4.3% of samples
+2026-03-26 22:17:00,442  WARNING     ⚠  Regime class 5 is only 2.1% of samples
+2026-03-26 22:17:00,442  INFO      [PROC] TSX_TDTO_1D_20150101_20260326.csv
+2026-03-26 22:17:00,589  INFO        ✓  2640 windows × 29 features
+2026-03-26 22:17:00,589  WARNING     ⚠  Regime class 2 is only 2.0% of samples
+2026-03-26 22:17:00,589  WARNING     ⚠  Regime class 5 is only 1.9% of samples
+2026-03-26 22:17:00,590  INFO      [PROC] TSX_TDTO_1H_20240405_20260326.csv
+2026-03-26 22:17:00,704  INFO        ✓  3275 windows × 29 features
+2026-03-26 22:17:00,704  WARNING     ⚠  Regime class 1 is only 0.1% of samples
+2026-03-26 22:17:00,704  WARNING     ⚠  Regime class 4 is only 2.0% of samples
+2026-03-26 22:17:00,705  INFO      [PROC] TSX_TDTO_1W_20150101_20260326.csv
+2026-03-26 22:17:00,764  INFO        ✓  408 windows × 29 features
+2026-03-26 22:17:00,764  WARNING     ⚠  Regime class 1 is only 4.7% of samples
+2026-03-26 22:17:00,764  INFO      [PROC] TSX_TDTO_4H_20240405_20260326.csv
+2026-03-26 22:17:00,831  INFO        ✓  981 windows × 29 features
+2026-03-26 22:17:00,831  WARNING     ⚠  Regime class 1 is only 2.7% of samples
+2026-03-26 22:17:00,832  WARNING     ⚠  Regime class 5 is only 0.1% of samples
+2026-03-26 22:17:01,171  INFO        → Inspect CSV written: ASX_ANZAX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:01,216  INFO        → Inspect CSV written: ASX_ANZAX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:01,570  INFO        → Inspect CSV written: ASX_BHPAX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:01,619  INFO        → Inspect CSV written: ASX_BHPAX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:01,964  INFO        → Inspect CSV written: ASX_CBAAX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:02,009  INFO        → Inspect CSV written: ASX_CBAAX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:02,360  INFO        → Inspect CSV written: ASX_CSLAX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:02,407  INFO        → Inspect CSV written: ASX_CSLAX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:02,744  INFO        → Inspect CSV written: ASX_WBCAX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:02,793  INFO        → Inspect CSV written: ASX_WBCAX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:03,128  INFO        → Inspect CSV written: CBOT_ZWF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:03,413  INFO        → Inspect CSV written: CBOT_ZWF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:03,469  INFO        → Inspect CSV written: CBOT_ZWF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:03,745  INFO        → Inspect CSV written: CBOT_ZWF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:04,063  INFO        → Inspect CSV written: COMEX_GCF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:04,442  INFO        → Inspect CSV written: COMEX_GCF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:04,508  INFO        → Inspect CSV written: COMEX_GCF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:04,897  INFO        → Inspect CSV written: COMEX_GCF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:05,253  INFO        → Inspect CSV written: COMEX_HGF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:05,670  INFO        → Inspect CSV written: COMEX_HGF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:05,727  INFO        → Inspect CSV written: COMEX_HGF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:06,079  INFO        → Inspect CSV written: COMEX_HGF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:06,598  INFO        → Inspect CSV written: COMEX_SIF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:07,218  INFO        → Inspect CSV written: COMEX_SIF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:07,314  INFO        → Inspect CSV written: COMEX_SIF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:08,016  INFO        → Inspect CSV written: COMEX_SIF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:08,888  INFO        → Inspect CSV written: CRYPTO_BTC-USD_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:08,985  INFO        → Inspect CSV written: CRYPTO_BTC-USD_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:09,593  INFO        → Inspect CSV written: CRYPTO_BTC-USD_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:09,960  INFO        → Inspect CSV written: CRYPTO_ETH-USD_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:10,403  INFO        → Inspect CSV written: CRYPTO_ETH-USD_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:10,831  INFO        → Inspect CSV written: DAX_GDAXI_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:11,020  INFO        → Inspect CSV written: DAX_GDAXI_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:11,346  INFO        → Inspect CSV written: EURONEXT_ASMLAS_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:11,516  INFO        → Inspect CSV written: EURONEXT_ASMLAS_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:11,859  INFO        → Inspect CSV written: EURONEXT_MCPA_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:12,036  INFO        → Inspect CSV written: EURONEXT_MCPA_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:12,380  INFO        → Inspect CSV written: EURONEXT_SAPDE_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:12,548  INFO        → Inspect CSV written: EURONEXT_SAPDE_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:12,921  INFO        → Inspect CSV written: EURONEXT_SIEDE_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:13,178  INFO        → Inspect CSV written: EURONEXT_SIEDE_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:13,561  INFO        → Inspect CSV written: EURONEXT_TTEPA_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:13,729  INFO        → Inspect CSV written: EURONEXT_TTEPA_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:14,093  INFO        → Inspect CSV written: FOREXCOM_AUDNZDX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:14,147  INFO        → Inspect CSV written: FOREXCOM_AUDNZDX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:14,555  INFO        → Inspect CSV written: FOREXCOM_AUDNZDX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:14,945  INFO        → Inspect CSV written: FOREXCOM_AUDUSDX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:15,007  INFO        → Inspect CSV written: FOREXCOM_AUDUSDX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:15,387  INFO        → Inspect CSV written: FOREXCOM_AUDUSDX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:15,755  INFO        → Inspect CSV written: FOREXCOM_EURCHFX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:15,849  INFO        → Inspect CSV written: FOREXCOM_EURCHFX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:16,238  INFO        → Inspect CSV written: FOREXCOM_EURCHFX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:16,599  INFO        → Inspect CSV written: FOREXCOM_EURGBPX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:16,664  INFO        → Inspect CSV written: FOREXCOM_EURGBPX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:17,100  INFO        → Inspect CSV written: FOREXCOM_EURGBPX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:17,454  INFO        → Inspect CSV written: FOREXCOM_EURUSDX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:17,511  INFO        → Inspect CSV written: FOREXCOM_EURUSDX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:18,067  INFO        → Inspect CSV written: FOREXCOM_EURUSDX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:18,621  INFO        → Inspect CSV written: FOREXCOM_GBPJPYX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:18,730  INFO        → Inspect CSV written: FOREXCOM_GBPJPYX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:19,389  INFO        → Inspect CSV written: FOREXCOM_GBPJPYX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:20,115  INFO        → Inspect CSV written: FOREXCOM_GBPUSDX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:20,211  INFO        → Inspect CSV written: FOREXCOM_GBPUSDX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:21,099  INFO        → Inspect CSV written: FOREXCOM_GBPUSDX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:21,661  INFO        → Inspect CSV written: FOREXCOM_USDCADX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:21,801  INFO        → Inspect CSV written: FOREXCOM_USDCADX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:22,435  INFO        → Inspect CSV written: FOREXCOM_USDCADX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:22,871  INFO        → Inspect CSV written: FOREXCOM_USDCHFX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:22,928  INFO        → Inspect CSV written: FOREXCOM_USDCHFX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:23,328  INFO        → Inspect CSV written: FOREXCOM_USDCHFX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:23,663  INFO        → Inspect CSV written: FOREXCOM_USDJPYX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:23,716  INFO        → Inspect CSV written: FOREXCOM_USDJPYX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:24,081  INFO        → Inspect CSV written: FOREXCOM_USDJPYX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:24,403  INFO        → Inspect CSV written: FTSE_FTSE_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:24,456  INFO        → Inspect CSV written: FTSE_FTSE_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:24,633  INFO        → Inspect CSV written: FTSE_FTSE_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:24,935  INFO        → Inspect CSV written: HSI_HSI_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:25,278  INFO        → Inspect CSV written: ICE_BZF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:25,641  INFO        → Inspect CSV written: ICE_BZF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:25,696  INFO        → Inspect CSV written: ICE_BZF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:26,072  INFO        → Inspect CSV written: ICE_BZF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:26,395  INFO        → Inspect CSV written: LSE_AZNL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:26,450  INFO        → Inspect CSV written: LSE_AZNL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:26,614  INFO        → Inspect CSV written: LSE_AZNL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:26,940  INFO        → Inspect CSV written: LSE_BPL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:26,995  INFO        → Inspect CSV written: LSE_BPL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:27,394  INFO        → Inspect CSV written: LSE_BPL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:27,738  INFO        → Inspect CSV written: LSE_GSKL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:27,830  INFO        → Inspect CSV written: LSE_GSKL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:28,052  INFO        → Inspect CSV written: LSE_GSKL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:28,708  INFO        → Inspect CSV written: LSE_HSBAL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:28,812  INFO        → Inspect CSV written: LSE_HSBAL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:29,125  INFO        → Inspect CSV written: LSE_HSBAL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:29,765  INFO        → Inspect CSV written: LSE_SHELL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:29,859  INFO        → Inspect CSV written: LSE_SHELL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:30,214  INFO        → Inspect CSV written: LSE_SHELL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:30,726  INFO        → Inspect CSV written: NIKKEI_N225_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:31,087  INFO        → Inspect CSV written: NYMEX_CLF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:31,424  INFO        → Inspect CSV written: NYMEX_CLF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:31,479  INFO        → Inspect CSV written: NYMEX_CLF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:31,850  INFO        → Inspect CSV written: NYMEX_CLF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:32,195  INFO        → Inspect CSV written: NYMEX_NGF_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:32,537  INFO        → Inspect CSV written: NYMEX_NGF_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:32,593  INFO        → Inspect CSV written: NYMEX_NGF_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:33,093  INFO        → Inspect CSV written: NYMEX_NGF_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:33,628  INFO        → Inspect CSV written: NYSE_AAPL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:34,083  INFO        → Inspect CSV written: NYSE_AAPL_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:34,134  INFO        → Inspect CSV written: NYSE_AAPL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:34,257  INFO        → Inspect CSV written: NYSE_AAPL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:34,605  INFO        → Inspect CSV written: NYSE_AMZN_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:35,012  INFO        → Inspect CSV written: NYSE_AMZN_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:35,069  INFO        → Inspect CSV written: NYSE_AMZN_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:35,196  INFO        → Inspect CSV written: NYSE_AMZN_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:35,637  INFO        → Inspect CSV written: NYSE_BAC_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:36,064  INFO        → Inspect CSV written: NYSE_BAC_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:36,141  INFO        → Inspect CSV written: NYSE_BAC_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:36,277  INFO        → Inspect CSV written: NYSE_BAC_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:36,603  INFO        → Inspect CSV written: NYSE_CVX_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:37,134  INFO        → Inspect CSV written: NYSE_CVX_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:37,226  INFO        → Inspect CSV written: NYSE_CVX_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:37,413  INFO        → Inspect CSV written: NYSE_CVX_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:38,044  INFO        → Inspect CSV written: NYSE_GOOGL_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:38,651  INFO        → Inspect CSV written: NYSE_GOOGL_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:38,754  INFO        → Inspect CSV written: NYSE_GOOGL_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:38,926  INFO        → Inspect CSV written: NYSE_GOOGL_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:39,324  INFO        → Inspect CSV written: NYSE_JNJ_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:39,784  INFO        → Inspect CSV written: NYSE_JNJ_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:39,836  INFO        → Inspect CSV written: NYSE_JNJ_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:39,965  INFO        → Inspect CSV written: NYSE_JNJ_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:40,289  INFO        → Inspect CSV written: NYSE_JPM_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:40,777  INFO        → Inspect CSV written: NYSE_JPM_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:40,860  INFO        → Inspect CSV written: NYSE_JPM_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:40,988  INFO        → Inspect CSV written: NYSE_JPM_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:41,344  INFO        → Inspect CSV written: NYSE_META_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:41,755  INFO        → Inspect CSV written: NYSE_META_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:41,812  INFO        → Inspect CSV written: NYSE_META_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:41,941  INFO        → Inspect CSV written: NYSE_META_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:42,289  INFO        → Inspect CSV written: NYSE_MSFT_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:42,823  INFO        → Inspect CSV written: NYSE_MSFT_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:42,914  INFO        → Inspect CSV written: NYSE_MSFT_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:43,103  INFO        → Inspect CSV written: NYSE_MSFT_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:43,652  INFO        → Inspect CSV written: NYSE_NVDA_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:44,454  INFO        → Inspect CSV written: NYSE_NVDA_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:44,579  INFO        → Inspect CSV written: NYSE_NVDA_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:44,777  INFO        → Inspect CSV written: NYSE_NVDA_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:45,278  INFO        → Inspect CSV written: NYSE_PG_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:45,798  INFO        → Inspect CSV written: NYSE_PG_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:45,885  INFO        → Inspect CSV written: NYSE_PG_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:46,034  INFO        → Inspect CSV written: NYSE_PG_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:46,400  INFO        → Inspect CSV written: NYSE_TSLA_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:46,799  INFO        → Inspect CSV written: NYSE_TSLA_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:46,855  INFO        → Inspect CSV written: NYSE_TSLA_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:46,990  INFO        → Inspect CSV written: NYSE_TSLA_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:47,355  INFO        → Inspect CSV written: NYSE_UNH_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:47,839  INFO        → Inspect CSV written: NYSE_UNH_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:47,936  INFO        → Inspect CSV written: NYSE_UNH_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:48,148  INFO        → Inspect CSV written: NYSE_UNH_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:48,470  INFO        → Inspect CSV written: NYSE_V_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:49,063  INFO        → Inspect CSV written: NYSE_V_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:49,144  INFO        → Inspect CSV written: NYSE_V_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:49,285  INFO        → Inspect CSV written: NYSE_V_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:49,941  INFO        → Inspect CSV written: NYSE_XOM_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:50,412  INFO        → Inspect CSV written: NYSE_XOM_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:50,492  INFO        → Inspect CSV written: NYSE_XOM_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:50,628  INFO        → Inspect CSV written: NYSE_XOM_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:51,026  INFO        → Inspect CSV written: SP500_GSPC_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:51,476  INFO        → Inspect CSV written: SP500_GSPC_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:51,534  INFO        → Inspect CSV written: SP500_GSPC_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:51,651  INFO        → Inspect CSV written: SP500_GSPC_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:52,009  INFO        → Inspect CSV written: TSX_CNRTO_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:52,426  INFO        → Inspect CSV written: TSX_CNRTO_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:52,481  INFO        → Inspect CSV written: TSX_CNRTO_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:52,613  INFO        → Inspect CSV written: TSX_CNRTO_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:52,934  INFO        → Inspect CSV written: TSX_MFCTO_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:53,447  INFO        → Inspect CSV written: TSX_MFCTO_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:53,527  INFO        → Inspect CSV written: TSX_MFCTO_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:53,664  INFO        → Inspect CSV written: TSX_MFCTO_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:54,044  INFO        → Inspect CSV written: TSX_RYTO_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:54,458  INFO        → Inspect CSV written: TSX_RYTO_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:54,539  INFO        → Inspect CSV written: TSX_RYTO_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:54,672  INFO        → Inspect CSV written: TSX_RYTO_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:55,009  INFO        → Inspect CSV written: TSX_SUTO_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:55,429  INFO        → Inspect CSV written: TSX_SUTO_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:55,481  INFO        → Inspect CSV written: TSX_SUTO_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:55,645  INFO        → Inspect CSV written: TSX_SUTO_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:56,194  INFO        → Inspect CSV written: TSX_TDTO_1D_20150101_20260326_inspect.csv
+2026-03-26 22:17:56,872  INFO        → Inspect CSV written: TSX_TDTO_1H_20240405_20260326_inspect.csv
+2026-03-26 22:17:56,943  INFO        → Inspect CSV written: TSX_TDTO_1W_20150101_20260326_inspect.csv
+2026-03-26 22:17:57,105  INFO        → Inspect CSV written: TSX_TDTO_4H_20240405_20260326_inspect.csv
+2026-03-26 22:17:57,105  INFO      ============================================================
+2026-03-26 22:17:57,105  INFO      Feature engineering complete.
+2026-03-26 22:17:57,106  INFO        Processed : 189 files
+2026-03-26 22:17:57,106  INFO        Skipped   : 47 files
+2026-03-26 22:17:57,106  INFO        Skipped list: ['ASX_ANZAX_1H_20240405_20260326.csv', 'ASX_ANZAX_1W_20150101_20260326.csv', 'ASX_BHPAX_1H_20240405_20260326.csv', 'ASX_BHPAX_1W_20150101_20260326.csv', 'ASX_CBAAX_1H_20240405_20260326.csv', 'ASX_CBAAX_1W_20150101_20260326.csv', 'ASX_CSLAX_1H_20240405_20260326.csv', 'ASX_CSLAX_1W_20150101_20260326.csv', 'ASX_WBCAX_1H_20240405_20260326.csv', 'ASX_WBCAX_1W_20150101_20260326.csv', 'CRYPTO_BTC-USD_1H_20240405_20260326.csv', 'CRYPTO_ETH-USD_1H_20240405_20260326.csv', 'CRYPTO_ETH-USD_1W_20150101_20260326.csv', 'DAX_GDAXI_1H_20240405_20260326.csv', 'DAX_GDAXI_1W_20150101_20260326.csv', 'EURONEXT_ASMLAS_1H_20240405_20260326.csv', 'EURONEXT_ASMLAS_1W_20150101_20260326.csv', 'EURONEXT_MCPA_1H_20240405_20260326.csv', 'EURONEXT_MCPA_1W_20150101_20260326.csv', 'EURONEXT_SAPDE_1H_20240405_20260326.csv', 'EURONEXT_SAPDE_1W_20150101_20260326.csv', 'EURONEXT_SIEDE_1H_20240405_20260326.csv', 'EURONEXT_SIEDE_1W_20150101_20260326.csv', 'EURONEXT_TTEPA_1H_20240405_20260326.csv', 'EURONEXT_TTEPA_1W_20150101_20260326.csv', 'FOREXCOM_AUDNZDX_1H_20240405_20260326.csv', 'FOREXCOM_AUDUSDX_1H_20240405_20260326.csv', 'FOREXCOM_EURCHFX_1H_20240405_20260326.csv', 'FOREXCOM_EURGBPX_1H_20240405_20260326.csv', 'FOREXCOM_EURUSDX_1H_20240405_20260326.csv', 'FOREXCOM_GBPJPYX_1H_20240405_20260326.csv', 'FOREXCOM_GBPUSDX_1H_20240405_20260326.csv', 'FOREXCOM_USDCADX_1H_20240405_20260326.csv', 'FOREXCOM_USDCHFX_1H_20240405_20260326.csv', 'FOREXCOM_USDJPYX_1H_20240405_20260326.csv', 'FTSE_FTSE_1H_20240405_20260326.csv', 'HSI_HSI_1H_20240405_20260326.csv', 'HSI_HSI_1W_20150101_20260326.csv', 'HSI_HSI_4H_20240405_20260326.csv', 'LSE_AZNL_1H_20240405_20260326.csv', 'LSE_BPL_1H_20240405_20260326.csv', 'LSE_GSKL_1H_20240405_20260326.csv', 'LSE_HSBAL_1H_20240405_20260326.csv', 'LSE_SHELL_1H_20240405_20260326.csv', 'NIKKEI_N225_1H_20240405_20260326.csv', 'NIKKEI_N225_1W_20150101_20260326.csv', 'NIKKEI_N225_4H_20240405_20260326.csv']
+2026-03-26 22:17:57,106  INFO        ✓  No NaN or Inf values detected in any output array.
+2026-03-26 22:17:57,106  INFO        Total training windows: 359566
+2026-03-26 22:17:57,394  INFO      
+Global regime class distribution:
+2026-03-26 22:17:57,394  INFO        Class 0: 40120 samples  ( 11.2%)
+2026-03-26 22:17:57,395  INFO        Class 1: 43801 samples  ( 12.2%)
+2026-03-26 22:17:57,396  INFO        Class 2: 17005 samples  (  4.7%) ⚠  BELOW 5%
+2026-03-26 22:17:57,397  INFO        Class 3: 114505 samples  ( 31.8%)
+2026-03-26 22:17:57,397  INFO        Class 4: 100908 samples  ( 28.1%)
+2026-03-26 22:17:57,398  INFO        Class 5: 43227 samples  ( 12.0%)
+2026-03-26 22:17:57,398  INFO      
+Feature columns (29 total):
+2026-03-26 22:17:57,399  INFO        - log_return
+2026-03-26 22:17:57,399  INFO        - body_ratio
+2026-03-26 22:17:57,399  INFO        - upper_wick_ratio
+2026-03-26 22:17:57,399  INFO        - lower_wick_ratio
+2026-03-26 22:17:57,399  INFO        - range_zscore
+2026-03-26 22:17:57,400  INFO        - volume_zscore
+2026-03-26 22:17:57,400  INFO        - volume_delta
+2026-03-26 22:17:57,400  INFO        - gap
+2026-03-26 22:17:57,400  INFO        - atr7_norm
+2026-03-26 22:17:57,400  INFO        - atr14_norm
+2026-03-26 22:17:57,401  INFO        - atr28_norm
+2026-03-26 22:17:57,403  INFO        - atr_ratio
+2026-03-26 22:17:57,403  INFO        - rsi14
+2026-03-26 22:17:57,403  INFO        - rsi28
+2026-03-26 22:17:57,403  INFO        - macd_hist
+2026-03-26 22:17:57,403  INFO        - roc_5
+2026-03-26 22:17:57,403  INFO        - roc_10
+2026-03-26 22:17:57,403  INFO        - roc_20
+2026-03-26 22:17:57,403  INFO        - roc_60
+2026-03-26 22:17:57,403  INFO        - bb_position
+2026-03-26 22:17:57,403  INFO        - dist_sma20
+2026-03-26 22:17:57,403  INFO        - dist_sma50
+2026-03-26 22:17:57,403  INFO        - range_percentile
+2026-03-26 22:17:57,403  INFO        - corr_index
+2026-03-26 22:17:57,403  INFO        - dow_sin
+2026-03-26 22:17:57,404  INFO        - dow_cos
+2026-03-26 22:17:57,404  INFO        - month_sin
+2026-03-26 22:17:57,404  INFO        - month_cos
+2026-03-26 22:17:57,404  INFO        - quarter_end_flag

@@ -1,0 +1,785 @@
+2026-03-26 22:12:32,399  INFO      Stage 1 Data Collection — Start
+2026-03-26 22:12:32,400  INFO      Output directory : /workspaces/shiny-octo-system/data/raw
+2026-03-26 22:12:32,400  INFO      Long history from: 2015-01-01
+2026-03-26 22:12:32,401  INFO      Intraday from    : 2024-04-05  (Yahoo Finance cap)
+2026-03-26 22:12:32,401  INFO      End date         : 2026-03-26
+2026-03-26 22:12:32,401  INFO      Total instruments: 59
+2026-03-26 22:12:32,401  INFO      ============================================================
+2026-03-26 22:12:32,402  INFO      Instrument: AAPL  [NYSE]
+2026-03-26 22:12:32,402  INFO      [DL]   AAPL — 1D — 1d
+2026-03-26 22:12:33,197  INFO        → Saved: data/raw/NYSE_AAPL_1D_20150101_20260326.csv
+2026-03-26 22:12:33,208  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:33,709  INFO      [DL]   AAPL — 1W — 1wk
+2026-03-26 22:12:33,873  INFO        → Saved: data/raw/NYSE_AAPL_1W_20150101_20260326.csv
+2026-03-26 22:12:33,875  INFO        ✓  586 rows — OK
+2026-03-26 22:12:34,375  INFO      [DL]   AAPL — 1H — 1h
+2026-03-26 22:12:34,599  INFO        → Saved: data/raw/NYSE_AAPL_1H_20240405_20260326.csv
+2026-03-26 22:12:34,606  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:35,141  INFO      [4H]  Resampled from 1H → data/raw/NYSE_AAPL_4H_20240405_20260326.csv
+2026-03-26 22:12:35,143  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:36,143  INFO      ============================================================
+2026-03-26 22:12:36,144  INFO      Instrument: MSFT  [NYSE]
+2026-03-26 22:12:36,144  INFO      [DL]   MSFT — 1D — 1d
+2026-03-26 22:12:36,404  INFO        → Saved: data/raw/NYSE_MSFT_1D_20150101_20260326.csv
+2026-03-26 22:12:36,409  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:36,910  INFO      [DL]   MSFT — 1W — 1wk
+2026-03-26 22:12:37,041  INFO        → Saved: data/raw/NYSE_MSFT_1W_20150101_20260326.csv
+2026-03-26 22:12:37,043  INFO        ✓  586 rows — OK
+2026-03-26 22:12:37,544  INFO      [DL]   MSFT — 1H — 1h
+2026-03-26 22:12:37,773  INFO        → Saved: data/raw/NYSE_MSFT_1H_20240405_20260326.csv
+2026-03-26 22:12:37,779  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:38,313  INFO      [4H]  Resampled from 1H → data/raw/NYSE_MSFT_4H_20240405_20260326.csv
+2026-03-26 22:12:38,315  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:39,316  INFO      ============================================================
+2026-03-26 22:12:39,316  INFO      Instrument: JPM  [NYSE]
+2026-03-26 22:12:39,317  INFO      [DL]   JPM — 1D — 1d
+2026-03-26 22:12:39,590  INFO        → Saved: data/raw/NYSE_JPM_1D_20150101_20260326.csv
+2026-03-26 22:12:39,594  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:40,095  INFO      [DL]   JPM — 1W — 1wk
+2026-03-26 22:12:40,232  INFO        → Saved: data/raw/NYSE_JPM_1W_20150101_20260326.csv
+2026-03-26 22:12:40,233  INFO        ✓  586 rows — OK
+2026-03-26 22:12:40,734  INFO      [DL]   JPM — 1H — 1h
+2026-03-26 22:12:40,932  INFO        → Saved: data/raw/NYSE_JPM_1H_20240405_20260326.csv
+2026-03-26 22:12:40,938  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:41,472  INFO      [4H]  Resampled from 1H → data/raw/NYSE_JPM_4H_20240405_20260326.csv
+2026-03-26 22:12:41,475  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:42,475  INFO      ============================================================
+2026-03-26 22:12:42,475  INFO      Instrument: XOM  [NYSE]
+2026-03-26 22:12:42,475  INFO      [DL]   XOM — 1D — 1d
+2026-03-26 22:12:42,847  INFO        → Saved: data/raw/NYSE_XOM_1D_20150101_20260326.csv
+2026-03-26 22:12:42,852  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:43,352  INFO      [DL]   XOM — 1W — 1wk
+2026-03-26 22:12:43,556  INFO        → Saved: data/raw/NYSE_XOM_1W_20150101_20260326.csv
+2026-03-26 22:12:43,557  INFO        ✓  586 rows — OK
+2026-03-26 22:12:44,058  INFO      [DL]   XOM — 1H — 1h
+2026-03-26 22:12:44,271  INFO        → Saved: data/raw/NYSE_XOM_1H_20240405_20260326.csv
+2026-03-26 22:12:44,277  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:44,812  INFO      [4H]  Resampled from 1H → data/raw/NYSE_XOM_4H_20240405_20260326.csv
+2026-03-26 22:12:44,815  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:45,815  INFO      ============================================================
+2026-03-26 22:12:45,815  INFO      Instrument: JNJ  [NYSE]
+2026-03-26 22:12:45,815  INFO      [DL]   JNJ — 1D — 1d
+2026-03-26 22:12:46,163  INFO        → Saved: data/raw/NYSE_JNJ_1D_20150101_20260326.csv
+2026-03-26 22:12:46,168  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:46,668  INFO      [DL]   JNJ — 1W — 1wk
+2026-03-26 22:12:46,839  INFO        → Saved: data/raw/NYSE_JNJ_1W_20150101_20260326.csv
+2026-03-26 22:12:46,840  INFO        ✓  586 rows — OK
+2026-03-26 22:12:47,341  INFO      [DL]   JNJ — 1H — 1h
+2026-03-26 22:12:47,642  INFO        → Saved: data/raw/NYSE_JNJ_1H_20240405_20260326.csv
+2026-03-26 22:12:47,648  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:48,182  INFO      [4H]  Resampled from 1H → data/raw/NYSE_JNJ_4H_20240405_20260326.csv
+2026-03-26 22:12:48,184  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:49,185  INFO      ============================================================
+2026-03-26 22:12:49,185  INFO      Instrument: PG  [NYSE]
+2026-03-26 22:12:49,185  INFO      [DL]   PG — 1D — 1d
+2026-03-26 22:12:49,588  INFO        → Saved: data/raw/NYSE_PG_1D_20150101_20260326.csv
+2026-03-26 22:12:49,593  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:50,093  INFO      [DL]   PG — 1W — 1wk
+2026-03-26 22:12:50,288  INFO        → Saved: data/raw/NYSE_PG_1W_20150101_20260326.csv
+2026-03-26 22:12:50,290  INFO        ✓  586 rows — OK
+2026-03-26 22:12:50,790  INFO      [DL]   PG — 1H — 1h
+2026-03-26 22:12:51,005  INFO        → Saved: data/raw/NYSE_PG_1H_20240405_20260326.csv
+2026-03-26 22:12:51,011  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:51,576  INFO      [4H]  Resampled from 1H → data/raw/NYSE_PG_4H_20240405_20260326.csv
+2026-03-26 22:12:51,578  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:52,578  INFO      ============================================================
+2026-03-26 22:12:52,579  INFO      Instrument: UNH  [NYSE]
+2026-03-26 22:12:52,579  INFO      [DL]   UNH — 1D — 1d
+2026-03-26 22:12:52,845  INFO        → Saved: data/raw/NYSE_UNH_1D_20150101_20260326.csv
+2026-03-26 22:12:52,850  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:53,350  INFO      [DL]   UNH — 1W — 1wk
+2026-03-26 22:12:53,482  INFO        → Saved: data/raw/NYSE_UNH_1W_20150101_20260326.csv
+2026-03-26 22:12:53,484  INFO        ✓  586 rows — OK
+2026-03-26 22:12:53,985  INFO      [DL]   UNH — 1H — 1h
+2026-03-26 22:12:54,229  INFO        → Saved: data/raw/NYSE_UNH_1H_20240405_20260326.csv
+2026-03-26 22:12:54,236  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:54,770  INFO      [4H]  Resampled from 1H → data/raw/NYSE_UNH_4H_20240405_20260326.csv
+2026-03-26 22:12:54,772  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:55,772  INFO      ============================================================
+2026-03-26 22:12:55,772  INFO      Instrument: BAC  [NYSE]
+2026-03-26 22:12:55,772  INFO      [DL]   BAC — 1D — 1d
+2026-03-26 22:12:56,141  INFO        → Saved: data/raw/NYSE_BAC_1D_20150101_20260326.csv
+2026-03-26 22:12:56,145  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:56,646  INFO      [DL]   BAC — 1W — 1wk
+2026-03-26 22:12:56,793  INFO        → Saved: data/raw/NYSE_BAC_1W_20150101_20260326.csv
+2026-03-26 22:12:56,794  INFO        ✓  586 rows — OK
+2026-03-26 22:12:57,295  INFO      [DL]   BAC — 1H — 1h
+2026-03-26 22:12:57,529  INFO        → Saved: data/raw/NYSE_BAC_1H_20240405_20260326.csv
+2026-03-26 22:12:57,535  INFO        ✓  3434 rows — OK
+2026-03-26 22:12:58,069  INFO      [4H]  Resampled from 1H → data/raw/NYSE_BAC_4H_20240405_20260326.csv
+2026-03-26 22:12:58,071  INFO        ✓  1151 rows — OK
+2026-03-26 22:12:59,071  INFO      ============================================================
+2026-03-26 22:12:59,072  INFO      Instrument: CVX  [NYSE]
+2026-03-26 22:12:59,072  INFO      [DL]   CVX — 1D — 1d
+2026-03-26 22:12:59,411  INFO        → Saved: data/raw/NYSE_CVX_1D_20150101_20260326.csv
+2026-03-26 22:12:59,416  INFO        ✓  2823 rows — OK
+2026-03-26 22:12:59,916  INFO      [DL]   CVX — 1W — 1wk
+2026-03-26 22:13:00,073  INFO        → Saved: data/raw/NYSE_CVX_1W_20150101_20260326.csv
+2026-03-26 22:13:00,074  INFO        ✓  586 rows — OK
+2026-03-26 22:13:00,575  INFO      [DL]   CVX — 1H — 1h
+2026-03-26 22:13:00,787  INFO        → Saved: data/raw/NYSE_CVX_1H_20240405_20260326.csv
+2026-03-26 22:13:00,797  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:01,331  INFO      [4H]  Resampled from 1H → data/raw/NYSE_CVX_4H_20240405_20260326.csv
+2026-03-26 22:13:01,333  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:02,334  INFO      ============================================================
+2026-03-26 22:13:02,334  INFO      Instrument: AMZN  [NYSE]
+2026-03-26 22:13:02,335  INFO      [DL]   AMZN — 1D — 1d
+2026-03-26 22:13:02,590  INFO        → Saved: data/raw/NYSE_AMZN_1D_20150101_20260326.csv
+2026-03-26 22:13:02,595  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:03,095  INFO      [DL]   AMZN — 1W — 1wk
+2026-03-26 22:13:03,188  INFO        → Saved: data/raw/NYSE_AMZN_1W_20150101_20260326.csv
+2026-03-26 22:13:03,190  INFO        ✓  586 rows — OK
+2026-03-26 22:13:03,690  INFO      [DL]   AMZN — 1H — 1h
+2026-03-26 22:13:03,894  INFO        → Saved: data/raw/NYSE_AMZN_1H_20240405_20260326.csv
+2026-03-26 22:13:03,900  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:04,435  INFO      [4H]  Resampled from 1H → data/raw/NYSE_AMZN_4H_20240405_20260326.csv
+2026-03-26 22:13:04,437  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:05,437  INFO      ============================================================
+2026-03-26 22:13:05,437  INFO      Instrument: GOOGL  [NYSE]
+2026-03-26 22:13:05,438  INFO      [DL]   GOOGL — 1D — 1d
+2026-03-26 22:13:05,649  INFO        → Saved: data/raw/NYSE_GOOGL_1D_20150101_20260326.csv
+2026-03-26 22:13:05,654  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:06,154  INFO      [DL]   GOOGL — 1W — 1wk
+2026-03-26 22:13:06,287  INFO        → Saved: data/raw/NYSE_GOOGL_1W_20150101_20260326.csv
+2026-03-26 22:13:06,288  INFO        ✓  586 rows — OK
+2026-03-26 22:13:06,789  INFO      [DL]   GOOGL — 1H — 1h
+2026-03-26 22:13:07,001  INFO        → Saved: data/raw/NYSE_GOOGL_1H_20240405_20260326.csv
+2026-03-26 22:13:07,007  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:07,543  INFO      [4H]  Resampled from 1H → data/raw/NYSE_GOOGL_4H_20240405_20260326.csv
+2026-03-26 22:13:07,545  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:08,545  INFO      ============================================================
+2026-03-26 22:13:08,545  INFO      Instrument: META  [NYSE]
+2026-03-26 22:13:08,545  INFO      [DL]   META — 1D — 1d
+2026-03-26 22:13:08,722  INFO        → Saved: data/raw/NYSE_META_1D_20150101_20260326.csv
+2026-03-26 22:13:08,727  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:09,228  INFO      [DL]   META — 1W — 1wk
+2026-03-26 22:13:09,312  INFO        → Saved: data/raw/NYSE_META_1W_20150101_20260326.csv
+2026-03-26 22:13:09,314  INFO        ✓  586 rows — OK
+2026-03-26 22:13:09,814  INFO      [DL]   META — 1H — 1h
+2026-03-26 22:13:10,023  INFO        → Saved: data/raw/NYSE_META_1H_20240405_20260326.csv
+2026-03-26 22:13:10,028  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:10,562  INFO      [4H]  Resampled from 1H → data/raw/NYSE_META_4H_20240405_20260326.csv
+2026-03-26 22:13:10,564  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:11,564  INFO      ============================================================
+2026-03-26 22:13:11,565  INFO      Instrument: TSLA  [NYSE]
+2026-03-26 22:13:11,565  INFO      [DL]   TSLA — 1D — 1d
+2026-03-26 22:13:11,801  INFO        → Saved: data/raw/NYSE_TSLA_1D_20150101_20260326.csv
+2026-03-26 22:13:11,806  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:12,306  INFO      [DL]   TSLA — 1W — 1wk
+2026-03-26 22:13:12,398  INFO        → Saved: data/raw/NYSE_TSLA_1W_20150101_20260326.csv
+2026-03-26 22:13:12,400  INFO        ✓  586 rows — OK
+2026-03-26 22:13:12,900  INFO      [DL]   TSLA — 1H — 1h
+2026-03-26 22:13:13,095  INFO        → Saved: data/raw/NYSE_TSLA_1H_20240405_20260326.csv
+2026-03-26 22:13:13,100  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:13,634  INFO      [4H]  Resampled from 1H → data/raw/NYSE_TSLA_4H_20240405_20260326.csv
+2026-03-26 22:13:13,636  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:14,636  INFO      ============================================================
+2026-03-26 22:13:14,637  INFO      Instrument: NVDA  [NYSE]
+2026-03-26 22:13:14,637  INFO      [DL]   NVDA — 1D — 1d
+2026-03-26 22:13:14,846  INFO        → Saved: data/raw/NYSE_NVDA_1D_20150101_20260326.csv
+2026-03-26 22:13:14,850  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:15,351  INFO      [DL]   NVDA — 1W — 1wk
+2026-03-26 22:13:15,455  INFO        → Saved: data/raw/NYSE_NVDA_1W_20150101_20260326.csv
+2026-03-26 22:13:15,457  INFO        ✓  586 rows — OK
+2026-03-26 22:13:15,958  INFO      [DL]   NVDA — 1H — 1h
+2026-03-26 22:13:16,248  INFO        → Saved: data/raw/NYSE_NVDA_1H_20240405_20260326.csv
+2026-03-26 22:13:16,256  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:16,792  INFO      [4H]  Resampled from 1H → data/raw/NYSE_NVDA_4H_20240405_20260326.csv
+2026-03-26 22:13:16,795  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:17,795  INFO      ============================================================
+2026-03-26 22:13:17,795  INFO      Instrument: V  [NYSE]
+2026-03-26 22:13:17,795  INFO      [DL]   V — 1D — 1d
+2026-03-26 22:13:18,060  INFO        → Saved: data/raw/NYSE_V_1D_20150101_20260326.csv
+2026-03-26 22:13:18,065  INFO        ✓  2823 rows — OK
+2026-03-26 22:13:18,565  INFO      [DL]   V — 1W — 1wk
+2026-03-26 22:13:18,679  INFO        → Saved: data/raw/NYSE_V_1W_20150101_20260326.csv
+2026-03-26 22:13:18,680  INFO        ✓  586 rows — OK
+2026-03-26 22:13:19,181  INFO      [DL]   V — 1H — 1h
+2026-03-26 22:13:19,412  INFO        → Saved: data/raw/NYSE_V_1H_20240405_20260326.csv
+2026-03-26 22:13:19,417  INFO        ✓  3434 rows — OK
+2026-03-26 22:13:19,951  INFO      [4H]  Resampled from 1H → data/raw/NYSE_V_4H_20240405_20260326.csv
+2026-03-26 22:13:19,953  INFO        ✓  1151 rows — OK
+2026-03-26 22:13:20,954  INFO      ============================================================
+2026-03-26 22:13:20,954  INFO      Instrument: SHEL.L  [LSE]
+2026-03-26 22:13:20,954  INFO      [DL]   SHEL.L — 1D — 1d
+2026-03-26 22:13:21,204  INFO        → Saved: data/raw/LSE_SHELL_1D_20150101_20260326.csv
+2026-03-26 22:13:21,207  INFO        ✓  2838 rows — OK
+2026-03-26 22:13:21,707  INFO      [DL]   SHEL.L — 1W — 1wk
+2026-03-26 22:13:21,814  INFO        → Saved: data/raw/LSE_SHELL_1W_20150101_20260326.csv
+2026-03-26 22:13:21,816  INFO        ✓  586 rows — OK
+2026-03-26 22:13:22,316  INFO      [DL]   SHEL.L — 1H — 1h
+2026-03-26 22:13:22,584  INFO        → Saved: data/raw/LSE_SHELL_1H_20240405_20260326.csv
+2026-03-26 22:13:22,589  INFO        ✓  4480 rows — OK
+2026-03-26 22:13:23,125  INFO      [4H]  Resampled from 1H → data/raw/LSE_SHELL_4H_20240405_20260326.csv
+2026-03-26 22:13:23,128  INFO        ✓  1492 rows — OK
+2026-03-26 22:13:24,128  INFO      ============================================================
+2026-03-26 22:13:24,128  INFO      Instrument: AZN.L  [LSE]
+2026-03-26 22:13:24,128  INFO      [DL]   AZN.L — 1D — 1d
+2026-03-26 22:13:24,406  INFO        → Saved: data/raw/LSE_AZNL_1D_20150101_20260326.csv
+2026-03-26 22:13:24,408  INFO        ✓  2838 rows — OK
+2026-03-26 22:13:24,909  INFO      [DL]   AZN.L — 1W — 1wk
+2026-03-26 22:13:25,073  INFO        → Saved: data/raw/LSE_AZNL_1W_20150101_20260326.csv
+2026-03-26 22:13:25,075  INFO        ✓  586 rows — OK
+2026-03-26 22:13:25,575  INFO      [DL]   AZN.L — 1H — 1h
+2026-03-26 22:13:25,797  INFO        → Saved: data/raw/LSE_AZNL_1H_20240405_20260326.csv
+2026-03-26 22:13:25,802  INFO        ✓  4480 rows — OK
+2026-03-26 22:13:26,339  INFO      [4H]  Resampled from 1H → data/raw/LSE_AZNL_4H_20240405_20260326.csv
+2026-03-26 22:13:26,342  INFO        ✓  1492 rows — OK
+2026-03-26 22:13:27,342  INFO      ============================================================
+2026-03-26 22:13:27,342  INFO      Instrument: HSBA.L  [LSE]
+2026-03-26 22:13:27,342  INFO      [DL]   HSBA.L — 1D — 1d
+2026-03-26 22:13:27,628  INFO        → Saved: data/raw/LSE_HSBAL_1D_20150101_20260326.csv
+2026-03-26 22:13:27,633  INFO        ✓  2838 rows — OK
+2026-03-26 22:13:28,133  INFO      [DL]   HSBA.L — 1W — 1wk
+2026-03-26 22:13:28,255  INFO        → Saved: data/raw/LSE_HSBAL_1W_20150101_20260326.csv
+2026-03-26 22:13:28,257  INFO        ✓  586 rows — OK
+2026-03-26 22:13:28,757  INFO      [DL]   HSBA.L — 1H — 1h
+2026-03-26 22:13:28,985  INFO        → Saved: data/raw/LSE_HSBAL_1H_20240405_20260326.csv
+2026-03-26 22:13:28,991  INFO        ✓  4480 rows — OK
+2026-03-26 22:13:29,532  INFO      [4H]  Resampled from 1H → data/raw/LSE_HSBAL_4H_20240405_20260326.csv
+2026-03-26 22:13:29,534  INFO        ✓  1492 rows — OK
+2026-03-26 22:13:30,535  INFO      ============================================================
+2026-03-26 22:13:30,535  INFO      Instrument: BP.L  [LSE]
+2026-03-26 22:13:30,535  INFO      [DL]   BP.L — 1D — 1d
+2026-03-26 22:13:30,896  INFO        → Saved: data/raw/LSE_BPL_1D_20150101_20260326.csv
+2026-03-26 22:13:30,900  INFO        ✓  2837 rows — OK
+2026-03-26 22:13:31,401  INFO      [DL]   BP.L — 1W — 1wk
+2026-03-26 22:13:31,540  INFO        → Saved: data/raw/LSE_BPL_1W_20150101_20260326.csv
+2026-03-26 22:13:31,541  INFO        ✓  586 rows — OK
+2026-03-26 22:13:32,042  INFO      [DL]   BP.L — 1H — 1h
+2026-03-26 22:13:32,297  INFO        → Saved: data/raw/LSE_BPL_1H_20240405_20260326.csv
+2026-03-26 22:13:32,303  INFO        ✓  4480 rows — OK
+2026-03-26 22:13:32,844  INFO      [4H]  Resampled from 1H → data/raw/LSE_BPL_4H_20240405_20260326.csv
+2026-03-26 22:13:32,846  INFO        ✓  1492 rows — OK
+2026-03-26 22:13:33,846  INFO      ============================================================
+2026-03-26 22:13:33,846  INFO      Instrument: GSK.L  [LSE]
+2026-03-26 22:13:33,847  INFO      [DL]   GSK.L — 1D — 1d
+2026-03-26 22:13:34,143  INFO        → Saved: data/raw/LSE_GSKL_1D_20150101_20260326.csv
+2026-03-26 22:13:34,148  INFO        ✓  2838 rows — OK
+2026-03-26 22:13:34,648  INFO      [DL]   GSK.L — 1W — 1wk
+2026-03-26 22:13:34,837  INFO        → Saved: data/raw/LSE_GSKL_1W_20150101_20260326.csv
+2026-03-26 22:13:34,838  INFO        ✓  586 rows — OK
+2026-03-26 22:13:35,339  INFO      [DL]   GSK.L — 1H — 1h
+2026-03-26 22:13:35,559  INFO        → Saved: data/raw/LSE_GSKL_1H_20240405_20260326.csv
+2026-03-26 22:13:35,564  INFO        ✓  4480 rows — OK
+2026-03-26 22:13:36,102  INFO      [4H]  Resampled from 1H → data/raw/LSE_GSKL_4H_20240405_20260326.csv
+2026-03-26 22:13:36,104  INFO        ✓  1492 rows — OK
+2026-03-26 22:13:37,104  INFO      ============================================================
+2026-03-26 22:13:37,105  INFO      Instrument: BHP.AX  [ASX]
+2026-03-26 22:13:37,105  INFO      [DL]   BHP.AX — 1D — 1d
+2026-03-26 22:13:37,431  INFO        → Saved: data/raw/ASX_BHPAX_1D_20150101_20260326.csv
+2026-03-26 22:13:37,436  INFO        ✓  2843 rows — OK
+2026-03-26 22:13:37,936  INFO      [DL]   BHP.AX — 1W — 1wk
+2026-03-26 22:13:38,124  INFO        → Saved: data/raw/ASX_BHPAX_1W_20150101_20260326.csv
+2026-03-26 22:13:38,125  INFO        ✓  587 rows — OK
+2026-03-26 22:13:38,626  INFO      [DL]   BHP.AX — 1H — 1h
+2026-03-26 22:13:38,844  INFO        → Saved: data/raw/ASX_BHPAX_1H_20240405_20260326.csv
+2026-03-26 22:13:38,849  INFO        ✓  3484 rows — OK
+2026-03-26 22:13:39,384  INFO      [4H]  Resampled from 1H → data/raw/ASX_BHPAX_4H_20240405_20260326.csv
+2026-03-26 22:13:39,386  INFO        ✓  1242 rows — OK
+2026-03-26 22:13:40,387  INFO      ============================================================
+2026-03-26 22:13:40,387  INFO      Instrument: CBA.AX  [ASX]
+2026-03-26 22:13:40,387  INFO      [DL]   CBA.AX — 1D — 1d
+2026-03-26 22:13:40,650  INFO        → Saved: data/raw/ASX_CBAAX_1D_20150101_20260326.csv
+2026-03-26 22:13:40,655  INFO        ✓  2843 rows — OK
+2026-03-26 22:13:41,155  INFO      [DL]   CBA.AX — 1W — 1wk
+2026-03-26 22:13:41,272  INFO        → Saved: data/raw/ASX_CBAAX_1W_20150101_20260326.csv
+2026-03-26 22:13:41,273  INFO        ✓  587 rows — OK
+2026-03-26 22:13:41,774  INFO      [DL]   CBA.AX — 1H — 1h
+2026-03-26 22:13:41,994  INFO        → Saved: data/raw/ASX_CBAAX_1H_20240405_20260326.csv
+2026-03-26 22:13:41,999  INFO        ✓  3468 rows — OK
+2026-03-26 22:13:42,534  INFO      [4H]  Resampled from 1H → data/raw/ASX_CBAAX_4H_20240405_20260326.csv
+2026-03-26 22:13:42,536  INFO        ✓  1242 rows — OK
+2026-03-26 22:13:43,537  INFO      ============================================================
+2026-03-26 22:13:43,537  INFO      Instrument: CSL.AX  [ASX]
+2026-03-26 22:13:43,537  INFO      [DL]   CSL.AX — 1D — 1d
+2026-03-26 22:13:43,834  INFO        → Saved: data/raw/ASX_CSLAX_1D_20150101_20260326.csv
+2026-03-26 22:13:43,838  INFO        ✓  2843 rows — OK
+2026-03-26 22:13:44,339  INFO      [DL]   CSL.AX — 1W — 1wk
+2026-03-26 22:13:44,480  INFO        → Saved: data/raw/ASX_CSLAX_1W_20150101_20260326.csv
+2026-03-26 22:13:44,484  INFO        ✓  587 rows — OK
+2026-03-26 22:13:44,987  INFO      [DL]   CSL.AX — 1H — 1h
+2026-03-26 22:13:45,206  INFO        → Saved: data/raw/ASX_CSLAX_1H_20240405_20260326.csv
+2026-03-26 22:13:45,211  INFO        ✓  3473 rows — OK
+2026-03-26 22:13:45,745  INFO      [4H]  Resampled from 1H → data/raw/ASX_CSLAX_4H_20240405_20260326.csv
+2026-03-26 22:13:45,748  INFO        ✓  1242 rows — OK
+2026-03-26 22:13:46,748  INFO      ============================================================
+2026-03-26 22:13:46,748  INFO      Instrument: WBC.AX  [ASX]
+2026-03-26 22:13:46,748  INFO      [DL]   WBC.AX — 1D — 1d
+2026-03-26 22:13:47,047  INFO        → Saved: data/raw/ASX_WBCAX_1D_20150101_20260326.csv
+2026-03-26 22:13:47,053  INFO        ✓  2843 rows — OK
+2026-03-26 22:13:47,554  INFO      [DL]   WBC.AX — 1W — 1wk
+2026-03-26 22:13:47,728  INFO        → Saved: data/raw/ASX_WBCAX_1W_20150101_20260326.csv
+2026-03-26 22:13:47,730  INFO        ✓  587 rows — OK
+2026-03-26 22:13:48,230  INFO      [DL]   WBC.AX — 1H — 1h
+2026-03-26 22:13:48,446  INFO        → Saved: data/raw/ASX_WBCAX_1H_20240405_20260326.csv
+2026-03-26 22:13:48,451  INFO        ✓  3475 rows — OK
+2026-03-26 22:13:48,986  INFO      [4H]  Resampled from 1H → data/raw/ASX_WBCAX_4H_20240405_20260326.csv
+2026-03-26 22:13:48,988  INFO        ✓  1242 rows — OK
+2026-03-26 22:13:49,988  INFO      ============================================================
+2026-03-26 22:13:49,988  INFO      Instrument: ANZ.AX  [ASX]
+2026-03-26 22:13:49,988  INFO      [DL]   ANZ.AX — 1D — 1d
+2026-03-26 22:13:50,283  INFO        → Saved: data/raw/ASX_ANZAX_1D_20150101_20260326.csv
+2026-03-26 22:13:50,288  INFO        ✓  2843 rows — OK
+2026-03-26 22:13:50,788  INFO      [DL]   ANZ.AX — 1W — 1wk
+2026-03-26 22:13:50,930  INFO        → Saved: data/raw/ASX_ANZAX_1W_20150101_20260326.csv
+2026-03-26 22:13:50,932  INFO        ✓  587 rows — OK
+2026-03-26 22:13:51,432  INFO      [DL]   ANZ.AX — 1H — 1h
+2026-03-26 22:13:51,617  INFO        → Saved: data/raw/ASX_ANZAX_1H_20240405_20260326.csv
+2026-03-26 22:13:51,623  INFO        ✓  3487 rows — OK
+2026-03-26 22:13:52,179  INFO      [4H]  Resampled from 1H → data/raw/ASX_ANZAX_4H_20240405_20260326.csv
+2026-03-26 22:13:52,181  INFO        ✓  1242 rows — OK
+2026-03-26 22:13:53,182  INFO      ============================================================
+2026-03-26 22:13:53,182  INFO      Instrument: RY.TO  [TSX]
+2026-03-26 22:13:53,182  INFO      [DL]   RY.TO — 1D — 1d
+2026-03-26 22:13:53,485  INFO        → Saved: data/raw/TSX_RYTO_1D_20150101_20260326.csv
+2026-03-26 22:13:53,490  INFO        ✓  2818 rows — OK
+2026-03-26 22:13:53,990  INFO      [DL]   RY.TO — 1W — 1wk
+2026-03-26 22:13:54,119  INFO        → Saved: data/raw/TSX_RYTO_1W_20150101_20260326.csv
+2026-03-26 22:13:54,123  INFO        ✓  586 rows — OK
+2026-03-26 22:13:54,624  INFO      [DL]   RY.TO — 1H — 1h
+2026-03-26 22:13:54,843  INFO        → Saved: data/raw/TSX_RYTO_1H_20240405_20260326.csv
+2026-03-26 22:13:54,848  INFO        ✓  3453 rows — OK
+2026-03-26 22:13:55,387  INFO      [4H]  Resampled from 1H → data/raw/TSX_RYTO_4H_20240405_20260326.csv
+2026-03-26 22:13:55,389  INFO        ✓  1159 rows — OK
+2026-03-26 22:13:56,389  INFO      ============================================================
+2026-03-26 22:13:56,390  INFO      Instrument: TD.TO  [TSX]
+2026-03-26 22:13:56,390  INFO      [DL]   TD.TO — 1D — 1d
+2026-03-26 22:13:56,673  INFO        → Saved: data/raw/TSX_TDTO_1D_20150101_20260326.csv
+2026-03-26 22:13:56,679  INFO        ✓  2818 rows — OK
+2026-03-26 22:13:57,180  INFO      [DL]   TD.TO — 1W — 1wk
+2026-03-26 22:13:57,323  INFO        → Saved: data/raw/TSX_TDTO_1W_20150101_20260326.csv
+2026-03-26 22:13:57,325  INFO        ✓  586 rows — OK
+2026-03-26 22:13:57,825  INFO      [DL]   TD.TO — 1H — 1h
+2026-03-26 22:13:58,004  INFO        → Saved: data/raw/TSX_TDTO_1H_20240405_20260326.csv
+2026-03-26 22:13:58,009  INFO        ✓  3453 rows — OK
+2026-03-26 22:13:58,543  INFO      [4H]  Resampled from 1H → data/raw/TSX_TDTO_4H_20240405_20260326.csv
+2026-03-26 22:13:58,545  INFO        ✓  1159 rows — OK
+2026-03-26 22:13:59,545  INFO      ============================================================
+2026-03-26 22:13:59,546  INFO      Instrument: CNR.TO  [TSX]
+2026-03-26 22:13:59,546  INFO      [DL]   CNR.TO — 1D — 1d
+2026-03-26 22:13:59,825  INFO        → Saved: data/raw/TSX_CNRTO_1D_20150101_20260326.csv
+2026-03-26 22:13:59,829  INFO        ✓  2818 rows — OK
+2026-03-26 22:14:00,330  INFO      [DL]   CNR.TO — 1W — 1wk
+2026-03-26 22:14:00,501  INFO        → Saved: data/raw/TSX_CNRTO_1W_20150101_20260326.csv
+2026-03-26 22:14:00,502  INFO        ✓  586 rows — OK
+2026-03-26 22:14:01,003  INFO      [DL]   CNR.TO — 1H — 1h
+2026-03-26 22:14:01,206  INFO        → Saved: data/raw/TSX_CNRTO_1H_20240405_20260326.csv
+2026-03-26 22:14:01,211  INFO        ✓  3453 rows — OK
+2026-03-26 22:14:01,745  INFO      [4H]  Resampled from 1H → data/raw/TSX_CNRTO_4H_20240405_20260326.csv
+2026-03-26 22:14:01,748  INFO        ✓  1159 rows — OK
+2026-03-26 22:14:02,748  INFO      ============================================================
+2026-03-26 22:14:02,748  INFO      Instrument: SU.TO  [TSX]
+2026-03-26 22:14:02,748  INFO      [DL]   SU.TO — 1D — 1d
+2026-03-26 22:14:03,018  INFO        → Saved: data/raw/TSX_SUTO_1D_20150101_20260326.csv
+2026-03-26 22:14:03,022  INFO        ✓  2818 rows — OK
+2026-03-26 22:14:03,523  INFO      [DL]   SU.TO — 1W — 1wk
+2026-03-26 22:14:03,657  INFO        → Saved: data/raw/TSX_SUTO_1W_20150101_20260326.csv
+2026-03-26 22:14:03,659  INFO        ✓  586 rows — OK
+2026-03-26 22:14:04,159  INFO      [DL]   SU.TO — 1H — 1h
+2026-03-26 22:14:04,370  INFO        → Saved: data/raw/TSX_SUTO_1H_20240405_20260326.csv
+2026-03-26 22:14:04,377  INFO        ✓  3453 rows — OK
+2026-03-26 22:14:04,911  INFO      [4H]  Resampled from 1H → data/raw/TSX_SUTO_4H_20240405_20260326.csv
+2026-03-26 22:14:04,913  INFO        ✓  1159 rows — OK
+2026-03-26 22:14:05,913  INFO      ============================================================
+2026-03-26 22:14:05,914  INFO      Instrument: MFC.TO  [TSX]
+2026-03-26 22:14:05,914  INFO      [DL]   MFC.TO — 1D — 1d
+2026-03-26 22:14:06,159  INFO        → Saved: data/raw/TSX_MFCTO_1D_20150101_20260326.csv
+2026-03-26 22:14:06,164  INFO        ✓  2818 rows — OK
+2026-03-26 22:14:06,664  INFO      [DL]   MFC.TO — 1W — 1wk
+2026-03-26 22:14:06,808  INFO        → Saved: data/raw/TSX_MFCTO_1W_20150101_20260326.csv
+2026-03-26 22:14:06,810  INFO        ✓  586 rows — OK
+2026-03-26 22:14:07,310  INFO      [DL]   MFC.TO — 1H — 1h
+2026-03-26 22:14:07,496  INFO        → Saved: data/raw/TSX_MFCTO_1H_20240405_20260326.csv
+2026-03-26 22:14:07,501  INFO        ✓  3453 rows — OK
+2026-03-26 22:14:08,035  INFO      [4H]  Resampled from 1H → data/raw/TSX_MFCTO_4H_20240405_20260326.csv
+2026-03-26 22:14:08,037  INFO        ✓  1159 rows — OK
+2026-03-26 22:14:09,038  INFO      ============================================================
+2026-03-26 22:14:09,038  INFO      Instrument: ASML.AS  [EURONEXT]
+2026-03-26 22:14:09,038  INFO      [DL]   ASML.AS — 1D — 1d
+2026-03-26 22:14:09,261  INFO        → Saved: data/raw/EURONEXT_ASMLAS_1D_20150101_20260326.csv
+2026-03-26 22:14:09,265  INFO        ✓  2874 rows — OK
+2026-03-26 22:14:09,766  INFO      [DL]   ASML.AS — 1W — 1wk
+2026-03-26 22:14:09,871  INFO        → Saved: data/raw/EURONEXT_ASMLAS_1W_20150101_20260326.csv
+2026-03-26 22:14:09,872  INFO        ✓  587 rows — OK
+2026-03-26 22:14:10,372  INFO      [DL]   ASML.AS — 1H — 1h
+2026-03-26 22:14:10,576  INFO        → Saved: data/raw/EURONEXT_ASMLAS_1H_20240405_20260326.csv
+2026-03-26 22:14:10,584  INFO        ✓  4524 rows — OK
+2026-03-26 22:14:11,127  INFO      [4H]  Resampled from 1H → data/raw/EURONEXT_ASMLAS_4H_20240405_20260326.csv
+2026-03-26 22:14:11,129  INFO        ✓  1508 rows — OK
+2026-03-26 22:14:12,130  INFO      ============================================================
+2026-03-26 22:14:12,130  INFO      Instrument: MC.PA  [EURONEXT]
+2026-03-26 22:14:12,130  INFO      [DL]   MC.PA — 1D — 1d
+2026-03-26 22:14:12,417  INFO        → Saved: data/raw/EURONEXT_MCPA_1D_20150101_20260326.csv
+2026-03-26 22:14:12,421  INFO        ✓  2875 rows — OK
+2026-03-26 22:14:12,922  INFO      [DL]   MC.PA — 1W — 1wk
+2026-03-26 22:14:13,047  INFO        → Saved: data/raw/EURONEXT_MCPA_1W_20150101_20260326.csv
+2026-03-26 22:14:13,048  INFO        ✓  587 rows — OK
+2026-03-26 22:14:13,549  INFO      [DL]   MC.PA — 1H — 1h
+2026-03-26 22:14:13,763  INFO        → Saved: data/raw/EURONEXT_MCPA_1H_20240405_20260326.csv
+2026-03-26 22:14:13,770  INFO        ✓  4524 rows — OK
+2026-03-26 22:14:14,310  INFO      [4H]  Resampled from 1H → data/raw/EURONEXT_MCPA_4H_20240405_20260326.csv
+2026-03-26 22:14:14,312  INFO        ✓  1508 rows — OK
+2026-03-26 22:14:15,313  INFO      ============================================================
+2026-03-26 22:14:15,313  INFO      Instrument: SAP.DE  [EURONEXT]
+2026-03-26 22:14:15,313  INFO      [DL]   SAP.DE — 1D — 1d
+2026-03-26 22:14:15,549  INFO        → Saved: data/raw/EURONEXT_SAPDE_1D_20150101_20260326.csv
+2026-03-26 22:14:15,554  INFO        ✓  2854 rows — OK
+2026-03-26 22:14:16,055  INFO      [DL]   SAP.DE — 1W — 1wk
+2026-03-26 22:14:16,196  INFO        → Saved: data/raw/EURONEXT_SAPDE_1W_20150101_20260326.csv
+2026-03-26 22:14:16,198  INFO        ✓  587 rows — OK
+2026-03-26 22:14:16,698  INFO      [DL]   SAP.DE — 1H — 1h
+2026-03-26 22:14:16,918  INFO        → Saved: data/raw/EURONEXT_SAPDE_1H_20240405_20260326.csv
+2026-03-26 22:14:16,925  INFO        ✓  4492 rows — OK
+2026-03-26 22:14:17,466  INFO      [4H]  Resampled from 1H → data/raw/EURONEXT_SAPDE_4H_20240405_20260326.csv
+2026-03-26 22:14:17,468  INFO        ✓  1498 rows — OK
+2026-03-26 22:14:18,468  INFO      ============================================================
+2026-03-26 22:14:18,469  INFO      Instrument: SIE.DE  [EURONEXT]
+2026-03-26 22:14:18,469  INFO      [DL]   SIE.DE — 1D — 1d
+2026-03-26 22:14:18,746  INFO        → Saved: data/raw/EURONEXT_SIEDE_1D_20150101_20260326.csv
+2026-03-26 22:14:18,751  INFO        ✓  2854 rows — OK
+2026-03-26 22:14:19,251  INFO      [DL]   SIE.DE — 1W — 1wk
+2026-03-26 22:14:19,378  INFO        → Saved: data/raw/EURONEXT_SIEDE_1W_20150101_20260326.csv
+2026-03-26 22:14:19,380  INFO        ✓  587 rows — OK
+2026-03-26 22:14:19,881  INFO      [DL]   SIE.DE — 1H — 1h
+2026-03-26 22:14:20,116  INFO        → Saved: data/raw/EURONEXT_SIEDE_1H_20240405_20260326.csv
+2026-03-26 22:14:20,123  INFO        ✓  4492 rows — OK
+2026-03-26 22:14:20,695  INFO      [4H]  Resampled from 1H → data/raw/EURONEXT_SIEDE_4H_20240405_20260326.csv
+2026-03-26 22:14:20,701  INFO        ✓  1498 rows — OK
+2026-03-26 22:14:21,702  INFO      ============================================================
+2026-03-26 22:14:21,702  INFO      Instrument: TTE.PA  [EURONEXT]
+2026-03-26 22:14:21,703  INFO      [DL]   TTE.PA — 1D — 1d
+2026-03-26 22:14:22,043  INFO        → Saved: data/raw/EURONEXT_TTEPA_1D_20150101_20260326.csv
+2026-03-26 22:14:22,049  INFO        ✓  2875 rows — OK
+2026-03-26 22:14:22,550  INFO      [DL]   TTE.PA — 1W — 1wk
+2026-03-26 22:14:22,714  INFO        → Saved: data/raw/EURONEXT_TTEPA_1W_20150101_20260326.csv
+2026-03-26 22:14:22,716  INFO        ✓  587 rows — OK
+2026-03-26 22:14:23,216  INFO      [DL]   TTE.PA — 1H — 1h
+2026-03-26 22:14:23,457  INFO        → Saved: data/raw/EURONEXT_TTEPA_1H_20240405_20260326.csv
+2026-03-26 22:14:23,465  INFO        ✓  4524 rows — OK
+2026-03-26 22:14:24,007  INFO      [4H]  Resampled from 1H → data/raw/EURONEXT_TTEPA_4H_20240405_20260326.csv
+2026-03-26 22:14:24,010  INFO        ✓  1508 rows — OK
+2026-03-26 22:14:25,010  INFO      ============================================================
+2026-03-26 22:14:25,010  INFO      Instrument: EURUSD=X  [FOREXCOM]
+2026-03-26 22:14:25,011  INFO      [DL]   EURUSD=X — 1D — 1d
+2026-03-26 22:14:25,249  INFO        → Saved: data/raw/FOREXCOM_EURUSDX_1D_20150101_20260326.csv
+2026-03-26 22:14:25,254  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:25,755  INFO      [DL]   EURUSD=X — 1W — 1wk
+2026-03-26 22:14:25,848  INFO        → Saved: data/raw/FOREXCOM_EURUSDX_1W_20150101_20260326.csv
+2026-03-26 22:14:25,850  INFO        ✓  587 rows — OK
+2026-03-26 22:14:26,350  INFO      [DL]   EURUSD=X — 1H — 1h
+2026-03-26 22:14:26,706  INFO        → Saved: data/raw/FOREXCOM_EURUSDX_1H_20240405_20260326.csv
+2026-03-26 22:14:26,720  INFO        ✓  12165 rows — OK
+2026-03-26 22:14:27,381  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_EURUSDX_4H_20240405_20260326.csv
+2026-03-26 22:14:27,387  INFO        ✓  3135 rows — OK
+2026-03-26 22:14:28,387  INFO      ============================================================
+2026-03-26 22:14:28,388  INFO      Instrument: GBPUSD=X  [FOREXCOM]
+2026-03-26 22:14:28,388  INFO      [DL]   GBPUSD=X — 1D — 1d
+2026-03-26 22:14:28,655  INFO        → Saved: data/raw/FOREXCOM_GBPUSDX_1D_20150101_20260326.csv
+2026-03-26 22:14:28,659  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:29,159  INFO      [DL]   GBPUSD=X — 1W — 1wk
+2026-03-26 22:14:29,252  INFO        → Saved: data/raw/FOREXCOM_GBPUSDX_1W_20150101_20260326.csv
+2026-03-26 22:14:29,253  INFO        ✓  587 rows — OK
+2026-03-26 22:14:29,754  INFO      [DL]   GBPUSD=X — 1H — 1h
+2026-03-26 22:14:30,225  INFO        → Saved: data/raw/FOREXCOM_GBPUSDX_1H_20240405_20260326.csv
+2026-03-26 22:14:30,238  INFO        ✓  12167 rows — OK
+2026-03-26 22:14:30,839  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_GBPUSDX_4H_20240405_20260326.csv
+2026-03-26 22:14:30,845  INFO        ✓  3135 rows — OK
+2026-03-26 22:14:31,845  INFO      ============================================================
+2026-03-26 22:14:31,845  INFO      Instrument: USDJPY=X  [FOREXCOM]
+2026-03-26 22:14:31,845  INFO      [DL]   USDJPY=X — 1D — 1d
+2026-03-26 22:14:32,036  INFO        → Saved: data/raw/FOREXCOM_USDJPYX_1D_20150101_20260326.csv
+2026-03-26 22:14:32,039  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:32,540  INFO      [DL]   USDJPY=X — 1W — 1wk
+2026-03-26 22:14:32,651  INFO        → Saved: data/raw/FOREXCOM_USDJPYX_1W_20150101_20260326.csv
+2026-03-26 22:14:32,653  INFO        ✓  587 rows — OK
+2026-03-26 22:14:33,153  INFO      [DL]   USDJPY=X — 1H — 1h
+2026-03-26 22:14:33,536  INFO        → Saved: data/raw/FOREXCOM_USDJPYX_1H_20240405_20260326.csv
+2026-03-26 22:14:33,550  INFO        ✓  12082 rows — OK
+2026-03-26 22:14:34,142  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_USDJPYX_4H_20240405_20260326.csv
+2026-03-26 22:14:34,148  INFO        ✓  3128 rows — OK
+2026-03-26 22:14:35,149  INFO      ============================================================
+2026-03-26 22:14:35,149  INFO      Instrument: AUDUSD=X  [FOREXCOM]
+2026-03-26 22:14:35,150  INFO      [DL]   AUDUSD=X — 1D — 1d
+2026-03-26 22:14:35,345  INFO        → Saved: data/raw/FOREXCOM_AUDUSDX_1D_20150101_20260326.csv
+2026-03-26 22:14:35,348  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:35,849  INFO      [DL]   AUDUSD=X — 1W — 1wk
+2026-03-26 22:14:35,953  INFO        → Saved: data/raw/FOREXCOM_AUDUSDX_1W_20150101_20260326.csv
+2026-03-26 22:14:35,954  INFO        ✓  587 rows — OK
+2026-03-26 22:14:36,455  INFO      [DL]   AUDUSD=X — 1H — 1h
+2026-03-26 22:14:36,927  INFO        → Saved: data/raw/FOREXCOM_AUDUSDX_1H_20240405_20260326.csv
+2026-03-26 22:14:36,939  INFO        ✓  12228 rows — OK
+2026-03-26 22:14:37,562  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_AUDUSDX_4H_20240405_20260326.csv
+2026-03-26 22:14:37,568  INFO        ✓  3144 rows — OK
+2026-03-26 22:14:38,569  INFO      ============================================================
+2026-03-26 22:14:38,569  INFO      Instrument: EURGBP=X  [FOREXCOM]
+2026-03-26 22:14:38,569  INFO      [DL]   EURGBP=X — 1D — 1d
+2026-03-26 22:14:38,796  INFO        → Saved: data/raw/FOREXCOM_EURGBPX_1D_20150101_20260326.csv
+2026-03-26 22:14:38,800  INFO        ✓  2924 rows — OK
+2026-03-26 22:14:39,300  INFO      [DL]   EURGBP=X — 1W — 1wk
+2026-03-26 22:14:39,425  INFO        → Saved: data/raw/FOREXCOM_EURGBPX_1W_20150101_20260326.csv
+2026-03-26 22:14:39,427  INFO        ✓  587 rows — OK
+2026-03-26 22:14:39,927  INFO      [DL]   EURGBP=X — 1H — 1h
+2026-03-26 22:14:40,363  INFO        → Saved: data/raw/FOREXCOM_EURGBPX_1H_20240405_20260326.csv
+2026-03-26 22:14:40,375  INFO        ✓  12185 rows — OK
+2026-03-26 22:14:40,964  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_EURGBPX_4H_20240405_20260326.csv
+2026-03-26 22:14:40,970  INFO        ✓  3138 rows — OK
+2026-03-26 22:14:41,970  INFO      ============================================================
+2026-03-26 22:14:41,971  INFO      Instrument: GBPJPY=X  [FOREXCOM]
+2026-03-26 22:14:41,971  INFO      [DL]   GBPJPY=X — 1D — 1d
+2026-03-26 22:14:42,260  INFO        → Saved: data/raw/FOREXCOM_GBPJPYX_1D_20150101_20260326.csv
+2026-03-26 22:14:42,263  INFO        ✓  2924 rows — OK
+2026-03-26 22:14:42,764  INFO      [DL]   GBPJPY=X — 1W — 1wk
+2026-03-26 22:14:42,858  INFO        → Saved: data/raw/FOREXCOM_GBPJPYX_1W_20150101_20260326.csv
+2026-03-26 22:14:42,859  INFO        ✓  587 rows — OK
+2026-03-26 22:14:43,360  INFO      [DL]   GBPJPY=X — 1H — 1h
+2026-03-26 22:14:43,844  INFO        → Saved: data/raw/FOREXCOM_GBPJPYX_1H_20240405_20260326.csv
+2026-03-26 22:14:43,857  INFO        ✓  12174 rows — OK
+2026-03-26 22:14:44,446  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_GBPJPYX_4H_20240405_20260326.csv
+2026-03-26 22:14:44,451  INFO        ✓  3136 rows — OK
+2026-03-26 22:14:45,453  INFO      ============================================================
+2026-03-26 22:14:45,454  INFO      Instrument: AUDNZD=X  [FOREXCOM]
+2026-03-26 22:14:45,454  INFO      [DL]   AUDNZD=X — 1D — 1d
+2026-03-26 22:14:45,682  INFO        → Saved: data/raw/FOREXCOM_AUDNZDX_1D_20150101_20260326.csv
+2026-03-26 22:14:45,685  INFO        ✓  2925 rows — OK
+2026-03-26 22:14:46,186  INFO      [DL]   AUDNZD=X — 1W — 1wk
+2026-03-26 22:14:46,281  INFO        → Saved: data/raw/FOREXCOM_AUDNZDX_1W_20150101_20260326.csv
+2026-03-26 22:14:46,283  INFO        ✓  587 rows — OK
+2026-03-26 22:14:46,783  INFO      [DL]   AUDNZD=X — 1H — 1h
+2026-03-26 22:14:47,188  INFO        → Saved: data/raw/FOREXCOM_AUDNZDX_1H_20240405_20260326.csv
+2026-03-26 22:14:47,202  INFO        ✓  12226 rows — OK
+2026-03-26 22:14:47,810  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_AUDNZDX_4H_20240405_20260326.csv
+2026-03-26 22:14:47,814  INFO        ✓  3144 rows — OK
+2026-03-26 22:14:48,815  INFO      ============================================================
+2026-03-26 22:14:48,815  INFO      Instrument: EURCHF=X  [FOREXCOM]
+2026-03-26 22:14:48,815  INFO      [DL]   EURCHF=X — 1D — 1d
+2026-03-26 22:14:49,029  INFO        → Saved: data/raw/FOREXCOM_EURCHFX_1D_20150101_20260326.csv
+2026-03-26 22:14:49,032  INFO        ✓  2924 rows — OK
+2026-03-26 22:14:49,532  INFO      [DL]   EURCHF=X — 1W — 1wk
+2026-03-26 22:14:49,637  INFO        → Saved: data/raw/FOREXCOM_EURCHFX_1W_20150101_20260326.csv
+2026-03-26 22:14:49,638  INFO        ✓  587 rows — OK
+2026-03-26 22:14:50,139  INFO      [DL]   EURCHF=X — 1H — 1h
+2026-03-26 22:14:50,554  INFO        → Saved: data/raw/FOREXCOM_EURCHFX_1H_20240405_20260326.csv
+2026-03-26 22:14:50,568  INFO        ✓  12173 rows — OK
+2026-03-26 22:14:51,158  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_EURCHFX_4H_20240405_20260326.csv
+2026-03-26 22:14:51,162  INFO        ✓  3136 rows — OK
+2026-03-26 22:14:52,162  INFO      ============================================================
+2026-03-26 22:14:52,163  INFO      Instrument: USDCAD=X  [FOREXCOM]
+2026-03-26 22:14:52,163  INFO      [DL]   USDCAD=X — 1D — 1d
+2026-03-26 22:14:52,364  INFO        → Saved: data/raw/FOREXCOM_USDCADX_1D_20150101_20260326.csv
+2026-03-26 22:14:52,367  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:52,868  INFO      [DL]   USDCAD=X — 1W — 1wk
+2026-03-26 22:14:52,962  INFO        → Saved: data/raw/FOREXCOM_USDCADX_1W_20150101_20260326.csv
+2026-03-26 22:14:52,963  INFO        ✓  587 rows — OK
+2026-03-26 22:14:53,464  INFO      [DL]   USDCAD=X — 1H — 1h
+2026-03-26 22:14:54,040  INFO        → Saved: data/raw/FOREXCOM_USDCADX_1H_20240405_20260326.csv
+2026-03-26 22:14:54,054  INFO        ✓  12236 rows — OK
+2026-03-26 22:14:54,645  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_USDCADX_4H_20240405_20260326.csv
+2026-03-26 22:14:54,658  INFO        ✓  3144 rows — OK
+2026-03-26 22:14:55,659  INFO      ============================================================
+2026-03-26 22:14:55,659  INFO      Instrument: USDCHF=X  [FOREXCOM]
+2026-03-26 22:14:55,659  INFO      [DL]   USDCHF=X — 1D — 1d
+2026-03-26 22:14:55,883  INFO        → Saved: data/raw/FOREXCOM_USDCHFX_1D_20150101_20260326.csv
+2026-03-26 22:14:55,889  INFO        ✓  2923 rows — OK
+2026-03-26 22:14:56,389  INFO      [DL]   USDCHF=X — 1W — 1wk
+2026-03-26 22:14:56,492  INFO        → Saved: data/raw/FOREXCOM_USDCHFX_1W_20150101_20260326.csv
+2026-03-26 22:14:56,493  INFO        ✓  587 rows — OK
+2026-03-26 22:14:56,994  INFO      [DL]   USDCHF=X — 1H — 1h
+2026-03-26 22:14:57,412  INFO        → Saved: data/raw/FOREXCOM_USDCHFX_1H_20240405_20260326.csv
+2026-03-26 22:14:57,426  INFO        ✓  12122 rows — OK
+2026-03-26 22:14:58,014  INFO      [4H]  Resampled from 1H → data/raw/FOREXCOM_USDCHFX_4H_20240405_20260326.csv
+2026-03-26 22:14:58,018  INFO        ✓  3136 rows — OK
+2026-03-26 22:14:59,019  INFO      ============================================================
+2026-03-26 22:14:59,019  INFO      Instrument: GC=F  [COMEX]
+2026-03-26 22:14:59,019  INFO      [DL]   GC=F — 1D — 1d
+2026-03-26 22:14:59,190  INFO        → Saved: data/raw/COMEX_GCF_1D_20150101_20260326.csv
+2026-03-26 22:14:59,195  INFO        ✓  2823 rows — OK
+2026-03-26 22:14:59,696  INFO      [DL]   GC=F — 1W — 1wk
+2026-03-26 22:14:59,789  INFO        → Saved: data/raw/COMEX_GCF_1W_20150101_20260326.csv
+2026-03-26 22:14:59,791  INFO        ✓  587 rows — OK
+2026-03-26 22:15:00,291  INFO      [DL]   GC=F — 1H — 1h
+2026-03-26 22:15:00,631  INFO        → Saved: data/raw/COMEX_GCF_1H_20240405_20260326.csv
+2026-03-26 22:15:00,642  INFO        ✓  11308 rows — OK
+2026-03-26 22:15:01,226  INFO      [4H]  Resampled from 1H → data/raw/COMEX_GCF_4H_20240405_20260326.csv
+2026-03-26 22:15:01,230  INFO        ✓  3064 rows — OK
+2026-03-26 22:15:02,230  INFO      ============================================================
+2026-03-26 22:15:02,231  INFO      Instrument: CL=F  [NYMEX]
+2026-03-26 22:15:02,231  INFO      [DL]   CL=F — 1D — 1d
+2026-03-26 22:15:02,502  INFO        → Saved: data/raw/NYMEX_CLF_1D_20150101_20260326.csv
+2026-03-26 22:15:02,505  INFO        ✓  2824 rows — OK
+2026-03-26 22:15:03,005  INFO      [DL]   CL=F — 1W — 1wk
+2026-03-26 22:15:03,090  INFO        → Saved: data/raw/NYMEX_CLF_1W_20150101_20260326.csv
+2026-03-26 22:15:03,092  INFO        ✓  587 rows — OK
+2026-03-26 22:15:03,592  INFO      [DL]   CL=F — 1H — 1h
+2026-03-26 22:15:04,052  INFO        → Saved: data/raw/NYMEX_CLF_1H_20240405_20260326.csv
+2026-03-26 22:15:04,070  INFO        ✓  11069 rows — OK
+2026-03-26 22:15:04,671  INFO      [4H]  Resampled from 1H → data/raw/NYMEX_CLF_4H_20240405_20260326.csv
+2026-03-26 22:15:04,682  INFO        ✓  3025 rows — OK
+2026-03-26 22:15:05,683  INFO      ============================================================
+2026-03-26 22:15:05,683  INFO      Instrument: BZ=F  [ICE]
+2026-03-26 22:15:05,683  INFO      [DL]   BZ=F — 1D — 1d
+2026-03-26 22:15:05,857  INFO        → Saved: data/raw/ICE_BZF_1D_20150101_20260326.csv
+2026-03-26 22:15:05,861  INFO        ✓  2825 rows — OK
+2026-03-26 22:15:06,361  INFO      [DL]   BZ=F — 1W — 1wk
+2026-03-26 22:15:06,472  INFO        → Saved: data/raw/ICE_BZF_1W_20150101_20260326.csv
+2026-03-26 22:15:06,474  INFO        ✓  587 rows — OK
+2026-03-26 22:15:06,975  INFO      [DL]   BZ=F — 1H — 1h
+2026-03-26 22:15:07,327  INFO        → Saved: data/raw/ICE_BZF_1H_20240405_20260326.csv
+2026-03-26 22:15:07,339  INFO        ✓  11187 rows — OK
+2026-03-26 22:15:07,928  INFO      [4H]  Resampled from 1H → data/raw/ICE_BZF_4H_20240405_20260326.csv
+2026-03-26 22:15:07,932  INFO        ✓  3044 rows — OK
+2026-03-26 22:15:08,932  INFO      ============================================================
+2026-03-26 22:15:08,932  INFO      Instrument: NG=F  [NYMEX]
+2026-03-26 22:15:08,932  INFO      [DL]   NG=F — 1D — 1d
+2026-03-26 22:15:09,144  INFO        → Saved: data/raw/NYMEX_NGF_1D_20150101_20260326.csv
+2026-03-26 22:15:09,149  INFO        ✓  2825 rows — OK
+2026-03-26 22:15:09,650  INFO      [DL]   NG=F — 1W — 1wk
+2026-03-26 22:15:09,735  INFO        → Saved: data/raw/NYMEX_NGF_1W_20150101_20260326.csv
+2026-03-26 22:15:09,737  INFO        ✓  587 rows — OK
+2026-03-26 22:15:10,237  INFO      [DL]   NG=F — 1H — 1h
+2026-03-26 22:15:10,651  INFO        → Saved: data/raw/NYMEX_NGF_1H_20240405_20260326.csv
+2026-03-26 22:15:10,663  INFO        ✓  10946 rows — OK
+2026-03-26 22:15:11,248  INFO      [4H]  Resampled from 1H → data/raw/NYMEX_NGF_4H_20240405_20260326.csv
+2026-03-26 22:15:11,253  INFO        ✓  2985 rows — OK
+2026-03-26 22:15:12,253  INFO      ============================================================
+2026-03-26 22:15:12,253  INFO      Instrument: ZW=F  [CBOT]
+2026-03-26 22:15:12,253  INFO      [DL]   ZW=F — 1D — 1d
+2026-03-26 22:15:12,416  INFO        → Saved: data/raw/CBOT_ZWF_1D_20150101_20260326.csv
+2026-03-26 22:15:12,419  INFO        ✓  2823 rows — OK
+2026-03-26 22:15:12,920  INFO      [DL]   ZW=F — 1W — 1wk
+2026-03-26 22:15:13,004  INFO        → Saved: data/raw/CBOT_ZWF_1W_20150101_20260326.csv
+2026-03-26 22:15:13,006  INFO        ✓  587 rows — OK
+2026-03-26 22:15:13,506  INFO      [DL]   ZW=F — 1H — 1h
+2026-03-26 22:15:13,832  INFO        → Saved: data/raw/CBOT_ZWF_1H_20240405_20260326.csv
+2026-03-26 22:15:13,840  INFO        ✓  9177 rows — OK
+2026-03-26 22:15:14,402  INFO      [4H]  Resampled from 1H → data/raw/CBOT_ZWF_4H_20240405_20260326.csv
+2026-03-26 22:15:14,404  INFO        ✓  2426 rows — OK
+2026-03-26 22:15:15,405  INFO      ============================================================
+2026-03-26 22:15:15,405  INFO      Instrument: HG=F  [COMEX]
+2026-03-26 22:15:15,405  INFO      [DL]   HG=F — 1D — 1d
+2026-03-26 22:15:15,615  INFO        → Saved: data/raw/COMEX_HGF_1D_20150101_20260326.csv
+2026-03-26 22:15:15,619  INFO        ✓  2824 rows — OK
+2026-03-26 22:15:16,119  INFO      [DL]   HG=F — 1W — 1wk
+2026-03-26 22:15:16,263  INFO        → Saved: data/raw/COMEX_HGF_1W_20150101_20260326.csv
+2026-03-26 22:15:16,266  INFO        ✓  587 rows — OK
+2026-03-26 22:15:16,767  INFO      [DL]   HG=F — 1H — 1h
+2026-03-26 22:15:17,222  INFO        → Saved: data/raw/COMEX_HGF_1H_20240405_20260326.csv
+2026-03-26 22:15:17,235  INFO        ✓  11304 rows — OK
+2026-03-26 22:15:17,820  INFO      [4H]  Resampled from 1H → data/raw/COMEX_HGF_4H_20240405_20260326.csv
+2026-03-26 22:15:17,827  INFO        ✓  3064 rows — OK
+2026-03-26 22:15:18,830  INFO      ============================================================
+2026-03-26 22:15:18,830  INFO      Instrument: SI=F  [COMEX]
+2026-03-26 22:15:18,830  INFO      [DL]   SI=F — 1D — 1d
+2026-03-26 22:15:19,045  INFO        → Saved: data/raw/COMEX_SIF_1D_20150101_20260326.csv
+2026-03-26 22:15:19,048  INFO        ✓  2823 rows — OK
+2026-03-26 22:15:19,548  INFO      [DL]   SI=F — 1W — 1wk
+2026-03-26 22:15:19,643  INFO        → Saved: data/raw/COMEX_SIF_1W_20150101_20260326.csv
+2026-03-26 22:15:19,645  INFO        ✓  587 rows — OK
+2026-03-26 22:15:20,146  INFO      [DL]   SI=F — 1H — 1h
+2026-03-26 22:15:20,567  INFO        → Saved: data/raw/COMEX_SIF_1H_20240405_20260326.csv
+2026-03-26 22:15:20,581  INFO        ✓  11306 rows — OK
+2026-03-26 22:15:21,168  INFO      [4H]  Resampled from 1H → data/raw/COMEX_SIF_4H_20240405_20260326.csv
+2026-03-26 22:15:21,173  INFO        ✓  3064 rows — OK
+2026-03-26 22:15:22,173  INFO      ============================================================
+2026-03-26 22:15:22,173  INFO      Instrument: ^GSPC  [SP500]
+2026-03-26 22:15:22,174  INFO      [DL]   ^GSPC — 1D — 1d
+2026-03-26 22:15:22,457  INFO        → Saved: data/raw/SP500_GSPC_1D_20150101_20260326.csv
+2026-03-26 22:15:22,460  INFO        ✓  2823 rows — OK
+2026-03-26 22:15:22,961  INFO      [DL]   ^GSPC — 1W — 1wk
+2026-03-26 22:15:23,044  INFO        → Saved: data/raw/SP500_GSPC_1W_20150101_20260326.csv
+2026-03-26 22:15:23,046  INFO        ✓  586 rows — OK
+2026-03-26 22:15:23,546  INFO      [DL]   ^GSPC — 1H — 1h
+2026-03-26 22:15:23,757  INFO        → Saved: data/raw/SP500_GSPC_1H_20240405_20260326.csv
+2026-03-26 22:15:23,762  INFO        ✓  3434 rows — OK
+2026-03-26 22:15:24,304  INFO      [4H]  Resampled from 1H → data/raw/SP500_GSPC_4H_20240405_20260326.csv
+2026-03-26 22:15:24,309  INFO        ✓  1151 rows — OK
+2026-03-26 22:15:25,310  INFO      ============================================================
+2026-03-26 22:15:25,310  INFO      Instrument: ^GDAXI  [DAX]
+2026-03-26 22:15:25,310  INFO      [DL]   ^GDAXI — 1D — 1d
+2026-03-26 22:15:25,505  INFO        → Saved: data/raw/DAX_GDAXI_1D_20150101_20260326.csv
+2026-03-26 22:15:25,509  INFO        ✓  2849 rows — OK
+2026-03-26 22:15:26,009  INFO      [DL]   ^GDAXI — 1W — 1wk
+2026-03-26 22:15:26,090  INFO        → Saved: data/raw/DAX_GDAXI_1W_20150101_20260326.csv
+2026-03-26 22:15:26,092  INFO        ✓  587 rows — OK
+2026-03-26 22:15:26,592  INFO      [DL]   ^GDAXI — 1H — 1h
+2026-03-26 22:15:26,809  INFO        → Saved: data/raw/DAX_GDAXI_1H_20240405_20260326.csv
+2026-03-26 22:15:26,814  INFO        ✓  4498 rows — OK
+2026-03-26 22:15:27,358  INFO      [4H]  Resampled from 1H → data/raw/DAX_GDAXI_4H_20240405_20260326.csv
+2026-03-26 22:15:27,361  INFO        ✓  1504 rows — OK
+2026-03-26 22:15:28,361  INFO      ============================================================
+2026-03-26 22:15:28,361  INFO      Instrument: ^N225  [NIKKEI]
+2026-03-26 22:15:28,362  INFO      [DL]   ^N225 — 1D — 1d
+2026-03-26 22:15:28,557  INFO        → Saved: data/raw/NIKKEI_N225_1D_20150101_20260326.csv
+2026-03-26 22:15:28,560  INFO        ✓  2742 rows — OK
+2026-03-26 22:15:29,061  INFO      [DL]   ^N225 — 1W — 1wk
+2026-03-26 22:15:29,155  INFO        → Saved: data/raw/NIKKEI_N225_1W_20150101_20260326.csv
+2026-03-26 22:15:29,157  INFO        ✓  585 rows — OK
+2026-03-26 22:15:29,658  INFO      [DL]   ^N225 — 1H — 1h
+2026-03-26 22:15:29,836  INFO        → Saved: data/raw/NIKKEI_N225_1H_20240405_20260326.csv
+2026-03-26 22:15:29,840  INFO        ✓  3348 rows — OK
+2026-03-26 22:15:30,371  INFO      [4H]  Resampled from 1H → data/raw/NIKKEI_N225_4H_20240405_20260326.csv
+2026-03-26 22:15:30,373  INFO        ✓  960 rows — OK
+2026-03-26 22:15:31,374  INFO      ============================================================
+2026-03-26 22:15:31,374  INFO      Instrument: ^FTSE  [FTSE]
+2026-03-26 22:15:31,374  INFO      [DL]   ^FTSE — 1D — 1d
+2026-03-26 22:15:31,545  INFO        → Saved: data/raw/FTSE_FTSE_1D_20150101_20260326.csv
+2026-03-26 22:15:31,549  INFO        ✓  2837 rows — OK
+2026-03-26 22:15:32,049  INFO      [DL]   ^FTSE — 1W — 1wk
+2026-03-26 22:15:32,133  INFO        → Saved: data/raw/FTSE_FTSE_1W_20150101_20260326.csv
+2026-03-26 22:15:32,134  INFO        ✓  586 rows — OK
+2026-03-26 22:15:32,635  INFO      [DL]   ^FTSE — 1H — 1h
+2026-03-26 22:15:32,818  INFO        → Saved: data/raw/FTSE_FTSE_1H_20240405_20260326.csv
+2026-03-26 22:15:32,823  INFO        ✓  4477 rows — OK
+2026-03-26 22:15:33,364  INFO      [4H]  Resampled from 1H → data/raw/FTSE_FTSE_4H_20240405_20260326.csv
+2026-03-26 22:15:33,367  INFO        ✓  1492 rows — OK
+2026-03-26 22:15:34,367  INFO      ============================================================
+2026-03-26 22:15:34,367  INFO      Instrument: ^HSI  [HSI]
+2026-03-26 22:15:34,367  INFO      [DL]   ^HSI — 1D — 1d
+2026-03-26 22:15:34,532  INFO        → Saved: data/raw/HSI_HSI_1D_20150101_20260326.csv
+2026-03-26 22:15:34,535  INFO        ✓  2762 rows — OK
+2026-03-26 22:15:35,036  INFO      [DL]   ^HSI — 1W — 1wk
+2026-03-26 22:15:35,118  INFO        → Saved: data/raw/HSI_HSI_1W_20150101_20260326.csv
+2026-03-26 22:15:35,120  INFO        ✓  587 rows — OK
+2026-03-26 22:15:35,620  INFO      [DL]   ^HSI — 1H — 1h
+2026-03-26 22:15:35,809  INFO        → Saved: data/raw/HSI_HSI_1H_20240405_20260326.csv
+2026-03-26 22:15:35,814  INFO        ✓  3359 rows — OK
+2026-03-26 22:15:36,344  INFO      [4H]  Resampled from 1H → data/raw/HSI_HSI_4H_20240405_20260326.csv
+2026-03-26 22:15:36,346  INFO        ✓  963 rows — OK
+2026-03-26 22:15:37,346  INFO      ============================================================
+2026-03-26 22:15:37,346  INFO      Instrument: BTC-USD  [CRYPTO]
+2026-03-26 22:15:37,346  INFO      [DL]   BTC-USD — 1D — 1d
+2026-03-26 22:15:37,520  INFO        → Saved: data/raw/CRYPTO_BTC-USD_1D_20150101_20260326.csv
+2026-03-26 22:15:37,524  INFO        ✓  4103 rows — OK
+2026-03-26 22:15:38,025  INFO      [DL]   BTC-USD — 1W — 1wk
+2026-03-26 22:15:38,116  INFO        → Saved: data/raw/CRYPTO_BTC-USD_1W_20150101_20260326.csv
+2026-03-26 22:15:38,121  INFO        ✓  587 rows — OK
+2026-03-26 22:15:38,622  INFO      [DL]   BTC-USD — 1H — 1h
+2026-03-26 22:15:39,052  INFO        → Saved: data/raw/CRYPTO_BTC-USD_1H_20240405_20260326.csv
+2026-03-26 22:15:39,069  INFO        ✓  17124 rows — OK
+2026-03-26 22:15:39,708  INFO      [4H]  Resampled from 1H → data/raw/CRYPTO_BTC-USD_4H_20240405_20260326.csv
+2026-03-26 22:15:39,713  INFO        ✓  4284 rows — OK
+2026-03-26 22:15:40,715  INFO      ============================================================
+2026-03-26 22:15:40,715  INFO      Instrument: ETH-USD  [CRYPTO]
+2026-03-26 22:15:40,715  INFO      [DL]   ETH-USD — 1D — 1d
+2026-03-26 22:15:40,865  INFO        → Saved: data/raw/CRYPTO_ETH-USD_1D_20150101_20260326.csv
+2026-03-26 22:15:40,869  INFO        ✓  3060 rows — OK
+2026-03-26 22:15:41,370  INFO      [DL]   ETH-USD — 1W — 1wk
+2026-03-26 22:15:41,438  INFO        → Saved: data/raw/CRYPTO_ETH-USD_1W_20150101_20260326.csv
+2026-03-26 22:15:41,440  INFO        ✓  438 rows — OK
+2026-03-26 22:15:41,940  INFO      [DL]   ETH-USD — 1H — 1h
+2026-03-26 22:15:42,452  INFO        → Saved: data/raw/CRYPTO_ETH-USD_1H_20240405_20260326.csv
+2026-03-26 22:15:42,469  INFO        ✓  17124 rows — OK
+2026-03-26 22:15:43,116  INFO      [4H]  Resampled from 1H → data/raw/CRYPTO_ETH-USD_4H_20240405_20260326.csv
+2026-03-26 22:15:43,121  INFO        ✓  4284 rows — OK
+2026-03-26 22:15:44,121  INFO      ============================================================
+2026-03-26 22:15:44,122  INFO      Collection complete.
+2026-03-26 22:15:44,122  INFO        Instruments attempted : 59
+2026-03-26 22:15:44,122  INFO        Successful            : 59
+2026-03-26 22:15:44,122  INFO        Failed / skipped      : none
+2026-03-26 22:15:44,122  INFO      CSVs saved to           : /workspaces/shiny-octo-system/data/raw
+2026-03-26 22:15:44,122  INFO      
+Files by resolution:
+2026-03-26 22:15:44,123  INFO        1D   : 59 files
+2026-03-26 22:15:44,123  INFO        1H   : 59 files
+2026-03-26 22:15:44,123  INFO        1W   : 59 files
+2026-03-26 22:15:44,123  INFO        4H   : 59 files
